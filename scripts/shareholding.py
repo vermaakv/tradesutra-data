@@ -5,7 +5,7 @@ TradeSutra weekly shareholding job (own code, Python standard library only).
 Runs on GitHub Actions every Saturday (and once by hand after a build). For about 1,000 companies
 (Nifty Total Market + Nifty Microcap 250 + the Big Bull investors' starting lists) it reads the
 named shareholders above 1% from Screener.in's public company pages, slowly (one request every
-2 seconds), and writes:
+3 seconds), and writes:
   data/holders.json      symbol -> latest and previous quarter's named holders, market cap, price
   data/holders_ids.json  symbol -> Screener.in company numbers (so later runs skip the page)
   data/holders_status.json  what the last run did
@@ -31,14 +31,17 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 SYM = re.compile(r"^[A-Z0-9&\-]{1,20}$")
 MAX_BYTES = 6 * 1024 * 1024
-GAP_S = float(os.environ.get("GAP_SECONDS", "2.0"))
+GAP_S = float(os.environ.get("GAP_SECONDS", "3.0"))
 MAX_MINUTES = float(os.environ.get("MAX_MINUTES", "50"))
 GROUPS = {"public": "Individual", "domestic_institutions": "Institutional", "foreign_institutions": "FII", "promoters": "Promoter"}
 # Promoter holdings are read only where a tracked investor is the promoter.
 PROMOTER_OF = {"DMART", "MOTILALOFS"}
+# Each list: niftyindices.com first, NSE's archive copy second.
 INDEX_LISTS = [
-    "https://www.niftyindices.com/IndexConstituent/ind_niftytotalmarket_list.csv",
-    "https://www.niftyindices.com/IndexConstituent/ind_niftymicrocap250_list.csv",
+    ["https://www.niftyindices.com/IndexConstituent/ind_niftytotalmarket_list.csv",
+     "https://nsearchives.nseindia.com/content/indices/ind_niftytotalmarket_list.csv"],
+    ["https://www.niftyindices.com/IndexConstituent/ind_niftymicrocap250_list.csv",
+     "https://nsearchives.nseindia.com/content/indices/ind_niftymicrocap250_list.csv"],
 ]
 # Market cap and price come from the company page, refreshed this often.
 PAGE_DAYS = 28
@@ -53,7 +56,7 @@ _last = [0.0]
 
 
 def get(url, accept="text/html"):
-    if not url.startswith(("https://www.screener.in/", "https://www.niftyindices.com/")):
+    if not url.startswith(("https://www.screener.in/", "https://www.niftyindices.com/", "https://nsearchives.nseindia.com/")):
         raise ValueError("address not allowed")
     if url.startswith("https://www.screener.in/"):
         wait = _last[0] + GAP_S - time.time()
@@ -61,18 +64,25 @@ def get(url, accept="text/html"):
             time.sleep(wait)
         _last[0] = time.time()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Language": "en-US,en;q=0.9"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            body = r.read(MAX_BYTES + 1)
-            if len(body) > MAX_BYTES:
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = r.read(MAX_BYTES + 1)
+                if len(body) > MAX_BYTES:
+                    return None
+                return body.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:
+                # Asked to slow down: rest, then try again (gives up after the third rest).
+                time.sleep(90 * (attempt + 1))
+                _last[0] = time.time()
+                continue
+            if e.code == 429:
+                raise SlowDown()
+            if e.code == 404:
                 return None
-            return body.decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        if e.code == 429:
-            raise SlowDown()
-        if e.code == 404:
-            return None
-        raise
+            raise
+    return None
 
 
 def load(name, default):
@@ -118,16 +128,19 @@ def clean(s):
 
 def company_list():
     syms, ok = [], 0
-    for url in INDEX_LISTS:
-        try:
-            text = get(url, "text/csv") or ""
-            for row in csv.DictReader(io.StringIO(text)):
-                s = (row.get("Symbol") or "").strip().upper()
-                if SYM.match(s):
-                    syms.append(s)
-            ok += 1
-        except Exception as e:  # noqa: BLE001
-            print("index list failed:", url, e)
+    for urls in INDEX_LISTS:
+        for url in urls:
+            try:
+                text = get(url, "text/csv") or ""
+                got = [(row.get("Symbol") or "").strip().upper() for row in csv.DictReader(io.StringIO(text))]
+                got = [x for x in got if SYM.match(x)]
+                if len(got) >= 50:  # a real list, not an error page
+                    syms += got
+                    ok += 1
+                    break
+                print("index list looked wrong:", url, len(got))
+            except Exception as e:  # noqa: BLE001
+                print("index list failed:", url, type(e).__name__)
     with open(os.path.join(HERE, "seeds.txt"), encoding="utf-8") as f:
         syms += [s.strip().upper() for s in f if SYM.match(s.strip().upper())]
     return list(dict.fromkeys(syms)), ok
@@ -157,17 +170,18 @@ def page_ids(sym):
 
 
 def investors(ids, group):
-    for i in [x for x in (ids.get("w"), ids.get("c")) if x]:
+    """Named holders of one group. Screener's API answers by company id; the warehouse id is tried second."""
+    for i in [x for x in dict.fromkeys((ids.get("c"), ids.get("w"))) if x]:
         text = get(f"https://www.screener.in/api/3/{i}/investors/{group}/quarterly/", "application/json")
         if text is None:
             continue
         try:
             obj = json.loads(text)
         except ValueError:
-            return {}
-        out = {}
+            continue
         if not isinstance(obj, dict):
-            return {}
+            continue
+        out = {}
         for name, q in obj.items():
             n = clean(str(name))[:150]
             if not n or not isinstance(q, dict):
@@ -179,7 +193,8 @@ def investors(ids, group):
                     m[d] = p
             if m:
                 out[n] = m
-        return out
+        if out:
+            return out
     return {}
 
 

@@ -29,10 +29,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Read named shareholders from Screener.in (about 50 minutes, one request every 2 s)
+      - name: Read named shareholders from Screener.in (about 50 minutes, one request every 3 s)
         run: python -I scripts/shareholding.py
         env:
-          MAX_MINUTES: "50"
+          MAX_MINUTES: "45"
       - name: One-time Trendlyne check
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.trendlyne }}
         run: python -I scripts/trendlyne_test.py
