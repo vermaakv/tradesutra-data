@@ -1,0 +1,36 @@
+name: Morning cues
+
+# About 8:40 AM IST, Monday to Friday (scheduled at 03:00 UTC = 8:30 IST; GitHub usually starts a few minutes late).
+on:
+  schedule:
+    - cron: "0 3 * * 1-5"
+  workflow_dispatch:
+
+# Only this repository's own files can be changed, with GitHub's built-in token for this run.
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: GIFT Nifty and US futures
+        run: python -I scripts/global_cues.py
+      - name: Save the data
+        run: |
+          git config user.name "tradesutra-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Morning cues $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
