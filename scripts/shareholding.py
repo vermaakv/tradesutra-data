@@ -225,7 +225,8 @@ def main():
             stop = f"time limit ({MAX_MINUTES:.0f} min)"
             break
         c = companies.get(s)
-        if c is not None and c.get("date") == newest and newest and read_at.get(s, "") >= (now.date() - dt.timedelta(days=80)).isoformat():
+        page_fresh = ids_all.get(s, {}).get("page_at", "") >= (now.date() - dt.timedelta(days=PAGE_DAYS)).isoformat()
+        if c is not None and c.get("date") == newest and newest and page_fresh and read_at.get(s, "") >= (now.date() - dt.timedelta(days=80)).isoformat():
             continue  # already has the newest quarter
         try:
             ids = ids_all.get(s)
