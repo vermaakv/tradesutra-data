@@ -1,9 +1,9 @@
 name: Morning cues
 
-# About 8:40 AM IST, Monday to Friday (scheduled at 03:00 UTC = 8:30 IST; GitHub usually starts a few minutes late).
+# Weekdays before the open: scheduled at 02:45 UTC = 8:15 IST (GitHub often starts scheduled runs 10-30 minutes late, so it lands before 9:15).
 on:
   schedule:
-    - cron: "0 3 * * 1-5"
+    - cron: "45 2 * * 1-5"
   workflow_dispatch:
 
 # Only this repository's own files can be changed, with GitHub's built-in token for this run.

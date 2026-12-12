@@ -40,6 +40,8 @@ INDEX_LISTS = [
     "https://www.niftyindices.com/IndexConstituent/ind_niftytotalmarket_list.csv",
     "https://www.niftyindices.com/IndexConstituent/ind_niftymicrocap250_list.csv",
 ]
+# Market cap and price come from the company page, refreshed this often.
+PAGE_DAYS = 28
 MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
 
@@ -227,12 +229,14 @@ def main():
             continue  # already has the newest quarter
         try:
             ids = ids_all.get(s)
-            if not ids:
+            stale_page = not ids or ids.get("page_at", "") < (now.date() - dt.timedelta(days=PAGE_DAYS)).isoformat()
+            if stale_page:
+                # The company page gives the market cap and price; it is read again every PAGE_DAYS days.
                 ids = page_ids(s)
                 if not ids:
                     read_at[s] = now.date().isoformat()
                     continue
-                ids_all[s] = {"w": ids["w"], "c": ids["c"]}
+                ids_all[s] = {"w": ids["w"], "c": ids["c"], "page_at": now.date().isoformat()}
             else:
                 ids = dict(ids)
                 if c:
