@@ -1,0 +1,190 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-11",
+ "items": [
+  {
+   "index": "NIFTY",
+   "condition": "all days",
+   "cases": 490,
+   "gap_up_pct": 24.5,
+   "flat_pct": 54.1,
+   "gap_down_pct": 21.4
+  },
+  {
+   "index": "NIFTY",
+   "condition": "day closed up 1% or more",
+   "cases": 50,
+   "gap_up_pct": 30.0,
+   "flat_pct": 40.0,
+   "gap_down_pct": 30.0
+  },
+  {
+   "index": "NIFTY",
+   "condition": "day closed down 1% or more",
+   "cases": 48,
+   "gap_up_pct": 43.8,
+   "flat_pct": 37.5,
+   "gap_down_pct": 18.8
+  },
+  {
+   "index": "NIFTY",
+   "condition": "closed in top 20% of day range",
+   "cases": 121,
+   "gap_up_pct": 28.1,
+   "flat_pct": 52.1,
+   "gap_down_pct": 19.8
+  },
+  {
+   "index": "NIFTY",
+   "condition": "closed in bottom 20% of day range",
+   "cases": 115,
+   "gap_up_pct": 26.1,
+   "flat_pct": 50.4,
+   "gap_down_pct": 23.5
+  },
+  {
+   "index": "NIFTY",
+   "condition": "VIX up 5% or more",
+   "cases": 63,
+   "gap_up_pct": 36.5,
+   "flat_pct": 39.7,
+   "gap_down_pct": 23.8
+  },
+  {
+   "index": "NIFTY",
+   "condition": "VIX down 5% or more",
+   "cases": 52,
+   "gap_up_pct": 21.2,
+   "flat_pct": 51.9,
+   "gap_down_pct": 26.9
+  },
+  {
+   "index": "NIFTY",
+   "condition": "PCR 1.2 or more",
+   "cases": 56,
+   "gap_up_pct": 30.4,
+   "flat_pct": 48.2,
+   "gap_down_pct": 21.4
+  },
+  {
+   "index": "NIFTY",
+   "condition": "PCR 0.8 or less",
+   "cases": 205,
+   "gap_up_pct": 23.4,
+   "flat_pct": 51.7,
+   "gap_down_pct": 24.9
+  },
+  {
+   "index": "NIFTY",
+   "condition": "ATM IV up 10% or more",
+   "cases": 127,
+   "gap_up_pct": 28.3,
+   "flat_pct": 50.4,
+   "gap_down_pct": 21.3
+  },
+  {
+   "index": "NIFTY",
+   "condition": "spot 1% or more below max pain",
+   "cases": 16,
+   "gap_up_pct": 50.0,
+   "flat_pct": 25.0,
+   "gap_down_pct": 25.0
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "all days",
+   "cases": 490,
+   "gap_up_pct": 23.1,
+   "flat_pct": 52.0,
+   "gap_down_pct": 24.9
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "day closed up 1% or more",
+   "cases": 64,
+   "gap_up_pct": 31.2,
+   "flat_pct": 40.6,
+   "gap_down_pct": 28.1
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "day closed down 1% or more",
+   "cases": 53,
+   "gap_up_pct": 35.8,
+   "flat_pct": 28.3,
+   "gap_down_pct": 35.8
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "closed in top 20% of day range",
+   "cases": 121,
+   "gap_up_pct": 28.1,
+   "flat_pct": 50.4,
+   "gap_down_pct": 21.5
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "closed in bottom 20% of day range",
+   "cases": 106,
+   "gap_up_pct": 18.9,
+   "flat_pct": 49.1,
+   "gap_down_pct": 32.1
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "VIX up 5% or more",
+   "cases": 63,
+   "gap_up_pct": 33.3,
+   "flat_pct": 38.1,
+   "gap_down_pct": 28.6
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "VIX down 5% or more",
+   "cases": 52,
+   "gap_up_pct": 19.2,
+   "flat_pct": 44.2,
+   "gap_down_pct": 36.5
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "PCR 1.2 or more",
+   "cases": 16,
+   "gap_up_pct": 37.5,
+   "flat_pct": 37.5,
+   "gap_down_pct": 25.0
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "PCR 0.8 or less",
+   "cases": 123,
+   "gap_up_pct": 26.0,
+   "flat_pct": 43.1,
+   "gap_down_pct": 30.9
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "ATM IV up 10% or more",
+   "cases": 56,
+   "gap_up_pct": 33.9,
+   "flat_pct": 41.1,
+   "gap_down_pct": 25.0
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "spot 1% or more above max pain",
+   "cases": 56,
+   "gap_up_pct": 30.4,
+   "flat_pct": 55.4,
+   "gap_down_pct": 14.3
+  },
+  {
+   "index": "BANKNIFTY",
+   "condition": "spot 1% or more below max pain",
+   "cases": 137,
+   "gap_up_pct": 32.1,
+   "flat_pct": 35.8,
+   "gap_down_pct": 32.1
+  }
+ ]
+}
