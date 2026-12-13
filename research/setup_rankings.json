@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-13T06:10:44Z",
+ "generated_at": "2026-12-13T07:01:13Z",
  "data_from": "2024-12-16",
  "data_to": "2026-12-11",
  "rules": {
@@ -9,7 +9,27 @@
  },
  "trading_days": 491,
  "stocks": 281,
+ "combos_tested": 812,
  "setups": [
+  {
+   "id": "pcr_high+below_50d__burst_up",
+   "tag": "pcr_high+below_50d",
+   "name": "Put-call OI ratio 1.3 or more + Close below 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 55,
+   "hit_train": 0.0364,
+   "base_train": 0.0076,
+   "lift_train": 4.772,
+   "n_test": 29,
+   "hit_test": 0.069,
+   "base_test": 0.0088,
+   "lift_test": 7.8289,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
   {
    "id": "pcr_high__burst_up",
    "tag": "pcr_high",
@@ -25,7 +45,199 @@
    "hit_test": 0.0519,
    "base_test": 0.0088,
    "lift_test": 5.8971,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "vol_spike_3x+breakout_20d__burst_up",
+   "tag": "vol_spike_3x+breakout_20d",
+   "name": "Volume 3x normal + Close above 20-day high",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 647,
+   "hit_train": 0.0216,
+   "base_train": 0.0076,
+   "lift_train": 2.8396,
+   "n_test": 78,
+   "hit_test": 0.0513,
+   "base_test": 0.0088,
+   "lift_test": 5.8215,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0256
+  },
+  {
+   "id": "breakout_20d+close_near_high_vol__burst_up",
+   "tag": "breakout_20d+close_near_high_vol",
+   "name": "Close above 20-day high + Close in top 10% of range on 1.5x volume",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 527,
+   "hit_train": 0.0152,
+   "base_train": 0.0076,
+   "lift_train": 1.9921,
+   "n_test": 122,
+   "hit_test": 0.0492,
+   "base_test": 0.0088,
+   "lift_test": 5.5829,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0164
+  },
+  {
+   "id": "vol_spike_3x+oi_jump__burst_dn",
+   "tag": "vol_spike_3x+oi_jump",
+   "name": "Volume 3x normal + Futures OI up 10% or more in a day",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 579,
+   "hit_train": 0.019,
+   "base_train": 0.0063,
+   "lift_train": 3.0063,
+   "n_test": 56,
+   "hit_test": 0.0357,
+   "base_test": 0.0066,
+   "lift_test": 5.4413,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "vol_spike_3x+short_covering__burst_up",
+   "tag": "vol_spike_3x+short_covering",
+   "name": "Volume 3x normal + Futures short covering",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 534,
+   "hit_train": 0.0243,
+   "base_train": 0.0076,
+   "lift_train": 3.1947,
+   "n_test": 85,
+   "hit_test": 0.0471,
+   "base_test": 0.0088,
+   "lift_test": 5.3421,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0118
+  },
+  {
+   "id": "long_buildup+pcr_high__burst_up",
+   "tag": "long_buildup+pcr_high",
+   "name": "Futures long build-up + Put-call OI ratio 1.3 or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 144,
+   "hit_train": 0.0208,
+   "base_train": 0.0076,
+   "lift_train": 2.734,
+   "n_test": 24,
+   "hit_test": 0.0417,
+   "base_test": 0.0088,
+   "lift_test": 4.73,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "oi_jump+trend_up__burst_up",
+   "tag": "oi_jump+trend_up",
+   "name": "Futures OI up 10% or more in a day + Uptrend (close above rising 20-day average)",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1257,
+   "hit_train": 0.0167,
+   "base_train": 0.0076,
+   "lift_train": 2.1924,
+   "n_test": 79,
+   "hit_test": 0.038,
+   "base_test": 0.0088,
+   "lift_test": 4.3109,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0127
+  },
+  {
+   "id": "oi_jump+pcr_low__burst_dn",
+   "tag": "oi_jump+pcr_low",
+   "name": "Futures OI up 10% or more in a day + Put-call OI ratio 0.6 or less",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 1128,
+   "hit_train": 0.0151,
+   "base_train": 0.0063,
+   "lift_train": 2.3848,
+   "n_test": 112,
+   "hit_test": 0.0268,
+   "base_test": 0.0066,
+   "lift_test": 4.0809,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0089
+  },
+  {
+   "id": "vol_spike_3x+above_50d__burst_up",
+   "tag": "vol_spike_3x+above_50d",
+   "name": "Volume 3x normal + Close above 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1100,
+   "hit_train": 0.0191,
+   "base_train": 0.0076,
+   "lift_train": 2.5053,
+   "n_test": 114,
+   "hit_test": 0.0351,
+   "base_test": 0.0088,
+   "lift_test": 3.9831,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0263
+  },
+  {
+   "id": "vol_spike_3x+up_day__burst_up",
+   "tag": "vol_spike_3x+up_day",
+   "name": "Volume 3x normal + Day closed up 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1194,
+   "hit_train": 0.0201,
+   "base_train": 0.0076,
+   "lift_train": 2.6378,
+   "n_test": 150,
+   "hit_test": 0.0333,
+   "base_test": 0.0088,
+   "lift_test": 3.784,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0267
+  },
+  {
+   "id": "pcr_high+up_day__burst_up",
+   "tag": "pcr_high+up_day",
+   "name": "Put-call OI ratio 1.3 or more + Day closed up 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 176,
+   "hit_train": 0.017,
+   "base_train": 0.0076,
+   "lift_train": 2.2369,
+   "n_test": 30,
+   "hit_test": 0.0333,
+   "base_test": 0.0088,
+   "lift_test": 3.784,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
   },
   {
    "id": "vol_spike_3x__burst_dn",
@@ -42,7 +254,351 @@
    "hit_test": 0.0241,
    "base_test": 0.0066,
    "lift_test": 3.6649,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "delivery_rise+short_buildup__burst_up",
+   "tag": "delivery_rise+short_buildup",
+   "name": "Delivery % 1.5x its 20-day average + Futures short build-up",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 358,
+   "hit_train": 0.014,
+   "base_train": 0.0076,
+   "lift_train": 1.8328,
+   "n_test": 31,
+   "hit_test": 0.0323,
+   "base_test": 0.0088,
+   "lift_test": 3.6619,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "vol_spike_3x+below_50d__burst_dn",
+   "tag": "vol_spike_3x+below_50d",
+   "name": "Volume 3x normal + Close below 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 794,
+   "hit_train": 0.0126,
+   "base_train": 0.0063,
+   "lift_train": 1.993,
+   "n_test": 168,
+   "hit_test": 0.0238,
+   "base_test": 0.0066,
+   "lift_test": 3.6275,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "vol_spike_3x+short_buildup__burst_dn",
+   "tag": "vol_spike_3x+short_buildup",
+   "name": "Volume 3x normal + Futures short build-up",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 746,
+   "hit_train": 0.0134,
+   "base_train": 0.0063,
+   "lift_train": 2.1212,
+   "n_test": 100,
+   "hit_test": 0.02,
+   "base_test": 0.0066,
+   "lift_test": 3.0471,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "vol_spike_3x+down_day__burst_dn",
+   "tag": "vol_spike_3x+down_day",
+   "name": "Volume 3x normal + Day closed down 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 769,
+   "hit_train": 0.0156,
+   "base_train": 0.0063,
+   "lift_train": 2.4693,
+   "n_test": 103,
+   "hit_test": 0.0194,
+   "base_test": 0.0066,
+   "lift_test": 2.9584,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "oi_jump+down_day__burst_dn",
+   "tag": "oi_jump+down_day",
+   "name": "Futures OI up 10% or more in a day + Day closed down 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 1374,
+   "hit_train": 0.0116,
+   "base_train": 0.0063,
+   "lift_train": 1.8427,
+   "n_test": 207,
+   "hit_test": 0.0193,
+   "base_test": 0.0066,
+   "lift_test": 2.9441,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0097
+  },
+  {
+   "id": "vol_spike_3x+breakdown_20d__burst_dn",
+   "tag": "vol_spike_3x+breakdown_20d",
+   "name": "Volume 3x normal + Close below 20-day low",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 373,
+   "hit_train": 0.0214,
+   "base_train": 0.0063,
+   "lift_train": 3.3939,
+   "n_test": 55,
+   "hit_test": 0.0182,
+   "base_test": 0.0066,
+   "lift_test": 2.7701,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "close_near_high_vol+above_50d__burst_up",
+   "tag": "close_near_high_vol+above_50d",
+   "name": "Close in top 10% of range on 1.5x volume + Close above 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 715,
+   "hit_train": 0.014,
+   "base_train": 0.0076,
+   "lift_train": 1.8354,
+   "n_test": 164,
+   "hit_test": 0.0244,
+   "base_test": 0.0088,
+   "lift_test": 2.7688,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0183
+  },
+  {
+   "id": "dryup_then_spike+breakout_20d__burst_up",
+   "tag": "dryup_then_spike+breakout_20d",
+   "name": "Volume dry-up, then 2x spike + Close above 20-day high",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 686,
+   "hit_train": 0.0146,
+   "base_train": 0.0076,
+   "lift_train": 1.913,
+   "n_test": 83,
+   "hit_test": 0.0241,
+   "base_test": 0.0088,
+   "lift_test": 2.7354,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "long_buildup+down_day__burst_up",
+   "tag": "long_buildup+down_day",
+   "name": "Futures long build-up + Day closed down 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 60,
+   "hit_train": 0.0167,
+   "base_train": 0.0076,
+   "lift_train": 2.1872,
+   "n_test": 42,
+   "hit_test": 0.0238,
+   "base_test": 0.0088,
+   "lift_test": 2.7028,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "close_near_low_vol+oi_jump__burst_dn",
+   "tag": "close_near_low_vol+oi_jump",
+   "name": "Close in bottom 10% of range on 1.5x volume + Futures OI up 10% or more in a day",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 150,
+   "hit_train": 0.02,
+   "base_train": 0.0063,
+   "lift_train": 3.1648,
+   "n_test": 57,
+   "hit_test": 0.0175,
+   "base_test": 0.0066,
+   "lift_test": 2.6729,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "close_near_high_vol+short_covering__burst_up",
+   "tag": "close_near_high_vol+short_covering",
+   "name": "Close in top 10% of range on 1.5x volume + Futures short covering",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 492,
+   "hit_train": 0.0142,
+   "base_train": 0.0076,
+   "lift_train": 1.8671,
+   "n_test": 171,
+   "hit_test": 0.0234,
+   "base_test": 0.0088,
+   "lift_test": 2.6554,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0117
+  },
+  {
+   "id": "breakdown_20d+iv_jump__burst_dn",
+   "tag": "breakdown_20d+iv_jump",
+   "name": "Close below 20-day low + ATM IV up 15% or more in a day",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 860,
+   "hit_train": 0.0105,
+   "base_train": 0.0063,
+   "lift_train": 1.656,
+   "n_test": 181,
+   "hit_test": 0.0166,
+   "base_test": 0.0066,
+   "lift_test": 2.5252,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0055
+  },
+  {
+   "id": "oi_jump+above_50d__burst_up",
+   "tag": "oi_jump+above_50d",
+   "name": "Futures OI up 10% or more in a day + Close above 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1381,
+   "hit_train": 0.013,
+   "base_train": 0.0076,
+   "lift_train": 1.7105,
+   "n_test": 93,
+   "hit_test": 0.0215,
+   "base_test": 0.0088,
+   "lift_test": 2.4413,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0108
+  },
+  {
+   "id": "close_near_high_vol+up_day__burst_up",
+   "tag": "close_near_high_vol+up_day",
+   "name": "Close in top 10% of range on 1.5x volume + Day closed up 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1031,
+   "hit_train": 0.0136,
+   "base_train": 0.0076,
+   "lift_train": 1.782,
+   "n_test": 286,
+   "hit_test": 0.021,
+   "base_test": 0.0088,
+   "lift_test": 2.3815,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0175
+  },
+  {
+   "id": "iv_jump+pcr_low__burst_dn",
+   "tag": "iv_jump+pcr_low",
+   "name": "ATM IV up 15% or more in a day + Put-call OI ratio 0.6 or less",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 2681,
+   "hit_train": 0.0119,
+   "base_train": 0.0063,
+   "lift_train": 1.8887,
+   "n_test": 337,
+   "hit_test": 0.0148,
+   "base_test": 0.0066,
+   "lift_test": 2.2605,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0119
+  },
+  {
+   "id": "dryup_then_spike+above_50d__burst_up",
+   "tag": "dryup_then_spike+above_50d",
+   "name": "Volume dry-up, then 2x spike + Close above 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1502,
+   "hit_train": 0.0186,
+   "base_train": 0.0076,
+   "lift_train": 2.4464,
+   "n_test": 153,
+   "hit_test": 0.0196,
+   "base_test": 0.0088,
+   "lift_test": 2.2259,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0065
+  },
+  {
+   "id": "oi_jump+up_day__burst_up",
+   "tag": "oi_jump+up_day",
+   "name": "Futures OI up 10% or more in a day + Day closed up 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1023,
+   "hit_train": 0.0176,
+   "base_train": 0.0076,
+   "lift_train": 2.309,
+   "n_test": 104,
+   "hit_test": 0.0192,
+   "base_test": 0.0088,
+   "lift_test": 2.1831,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0096
+  },
+  {
+   "id": "short_buildup+iv_jump__burst_dn",
+   "tag": "short_buildup+iv_jump",
+   "name": "Futures short build-up + ATM IV up 15% or more in a day",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 2667,
+   "hit_train": 0.0116,
+   "base_train": 0.0063,
+   "lift_train": 1.8393,
+   "n_test": 356,
+   "hit_test": 0.014,
+   "base_test": 0.0066,
+   "lift_test": 2.1398,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0084
   },
   {
    "id": "close_near_high_vol__burst_up",
@@ -59,7 +615,66 @@
    "hit_test": 0.0181,
    "base_test": 0.0088,
    "lift_test": 2.0578,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "dryup_then_spike+trend_up__burst_up",
+   "tag": "dryup_then_spike+trend_up",
+   "name": "Volume dry-up, then 2x spike + Uptrend (close above rising 20-day average)",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1211,
+   "hit_train": 0.0206,
+   "base_train": 0.0076,
+   "lift_train": 2.7091,
+   "n_test": 111,
+   "hit_test": 0.018,
+   "base_test": 0.0088,
+   "lift_test": 2.0454,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.009
+  },
+  {
+   "id": "iv_jump+trend_up__burst_up",
+   "tag": "iv_jump+trend_up",
+   "name": "ATM IV up 15% or more in a day + Uptrend (close above rising 20-day average)",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 2401,
+   "hit_train": 0.0133,
+   "base_train": 0.0076,
+   "lift_train": 1.749,
+   "n_test": 171,
+   "hit_test": 0.0175,
+   "base_test": 0.0088,
+   "lift_test": 1.9916,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0058
+  },
+  {
+   "id": "iv_jump+down_day__burst_dn",
+   "tag": "iv_jump+down_day",
+   "name": "ATM IV up 15% or more in a day + Day closed down 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 2676,
+   "hit_train": 0.0127,
+   "base_train": 0.0063,
+   "lift_train": 2.0105,
+   "n_test": 460,
+   "hit_test": 0.013,
+   "base_test": 0.0066,
+   "lift_test": 1.9872,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0087
   },
   {
    "id": "vol_spike_3x__burst_up",
@@ -76,7 +691,28 @@
    "hit_test": 0.0172,
    "base_test": 0.0088,
    "lift_test": 1.9505,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "dryup_then_spike+short_covering__burst_up",
+   "tag": "dryup_then_spike+short_covering",
+   "name": "Volume dry-up, then 2x spike + Futures short covering",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 688,
+   "hit_train": 0.016,
+   "base_train": 0.0076,
+   "lift_train": 2.0982,
+   "n_test": 125,
+   "hit_test": 0.016,
+   "base_test": 0.0088,
+   "lift_test": 1.8163,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
   },
   {
    "id": "dryup_then_spike__burst_dn",
@@ -93,7 +729,9 @@
    "hit_test": 0.0119,
    "base_test": 0.0066,
    "lift_test": 1.8138,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "oi_jump__burst_up",
@@ -110,7 +748,66 @@
    "hit_test": 0.0153,
    "base_test": 0.0088,
    "lift_test": 1.735,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "breakdown_20d+close_near_low_vol__burst_dn",
+   "tag": "breakdown_20d+close_near_low_vol",
+   "name": "Close below 20-day low + Close in bottom 10% of range on 1.5x volume",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 330,
+   "hit_train": 0.0273,
+   "base_train": 0.0063,
+   "lift_train": 4.3157,
+   "n_test": 88,
+   "hit_test": 0.0114,
+   "base_test": 0.0066,
+   "lift_test": 1.7313,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
+  },
+  {
+   "id": "close_near_high_vol+below_50d__run_up",
+   "tag": "close_near_high_vol+below_50d",
+   "name": "Close in top 10% of range on 1.5x volume + Close below 50-day average",
+   "rule": "Multi-Day Run",
+   "direction": "up",
+   "target": "run_up",
+   "n_train": 209,
+   "hit_train": 0.0766,
+   "base_train": 0.0402,
+   "lift_train": 1.9036,
+   "n_test": 151,
+   "hit_test": 0.0861,
+   "base_test": 0.0505,
+   "lift_test": 1.7057,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0331
+  },
+  {
+   "id": "oi_jump+below_50d__burst_up",
+   "tag": "oi_jump+below_50d",
+   "name": "Futures OI up 10% or more in a day + Close below 50-day average",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1423,
+   "hit_train": 0.0183,
+   "base_train": 0.0076,
+   "lift_train": 2.3977,
+   "n_test": 333,
+   "hit_test": 0.015,
+   "base_test": 0.0088,
+   "lift_test": 1.7045,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.012
   },
   {
    "id": "oi_jump__burst_dn",
@@ -127,7 +824,47 @@
    "hit_test": 0.0109,
    "base_test": 0.0066,
    "lift_test": 1.6633,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "iv_jump+up_day__burst_up",
+   "tag": "iv_jump+up_day",
+   "name": "ATM IV up 15% or more in a day + Day closed up 1% or more",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1851,
+   "hit_train": 0.0184,
+   "base_train": 0.0076,
+   "lift_train": 2.4105,
+   "n_test": 208,
+   "hit_test": 0.0144,
+   "base_test": 0.0088,
+   "lift_test": 1.6373,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0048
+  },
+  {
+   "id": "close_near_low_vol+pcr_low__burst_dn",
+   "tag": "close_near_low_vol+pcr_low",
+   "name": "Close in bottom 10% of range on 1.5x volume + Put-call OI ratio 0.6 or less",
+   "rule": "One-Day Burst",
+   "direction": "down",
+   "target": "burst_dn",
+   "n_train": 470,
+   "hit_train": 0.0213,
+   "base_train": 0.0063,
+   "lift_train": 3.3668,
+   "n_test": 95,
+   "hit_test": 0.0105,
+   "base_test": 0.0066,
+   "lift_test": 1.6037,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0
   },
   {
    "id": "distribution_3d__burst_dn",
@@ -144,7 +881,47 @@
    "hit_test": 0.0105,
    "base_test": 0.0066,
    "lift_test": 1.6037,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
+  },
+  {
+   "id": "oi_jump+trend_down__burst_up",
+   "tag": "oi_jump+trend_down",
+   "name": "Futures OI up 10% or more in a day + Downtrend (close below falling 20-day average)",
+   "rule": "One-Day Burst",
+   "direction": "up",
+   "target": "burst_up",
+   "n_train": 1493,
+   "hit_train": 0.0147,
+   "base_train": 0.0076,
+   "lift_train": 1.9337,
+   "n_test": 284,
+   "hit_test": 0.0141,
+   "base_test": 0.0088,
+   "lift_test": 1.5989,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0106
+  },
+  {
+   "id": "breakdown_20d+iv_jump__run_up",
+   "tag": "breakdown_20d+iv_jump",
+   "name": "Close below 20-day low + ATM IV up 15% or more in a day",
+   "rule": "Multi-Day Run",
+   "direction": "up",
+   "target": "run_up",
+   "n_train": 758,
+   "hit_train": 0.0726,
+   "base_train": 0.0402,
+   "lift_train": 1.8042,
+   "n_test": 180,
+   "hit_test": 0.0778,
+   "base_test": 0.0505,
+   "lift_test": 1.541,
+   "passed": true,
+   "combo": true,
+   "opposite_hit_test": 0.0444
   },
   {
    "id": "iv_jump__burst_dn",
@@ -161,7 +938,9 @@
    "hit_test": 0.0099,
    "base_test": 0.0066,
    "lift_test": 1.5135,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "dryup_then_spike__burst_up",
@@ -178,7 +957,9 @@
    "hit_test": 0.0119,
    "base_test": 0.0088,
    "lift_test": 1.3514,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "iv_jump__run_up",
@@ -195,7 +976,9 @@
    "hit_test": 0.066,
    "base_test": 0.0505,
    "lift_test": 1.3073,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_low_vol__burst_dn",
@@ -212,7 +995,9 @@
    "hit_test": 0.0084,
    "base_test": 0.0066,
    "lift_test": 1.2749,
-   "passed": true
+   "passed": true,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakout_20d__burst_up",
@@ -229,7 +1014,9 @@
    "hit_test": 0.0203,
    "base_test": 0.0088,
    "lift_test": 2.3089,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_high_vol__burst_dn",
@@ -246,7 +1033,9 @@
    "hit_test": 0.0151,
    "base_test": 0.0066,
    "lift_test": 2.3014,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "compression__run_dn",
@@ -263,7 +1052,9 @@
    "hit_test": 0.0722,
    "base_test": 0.0364,
    "lift_test": 1.9803,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "compression__burst_up",
@@ -280,7 +1071,9 @@
    "hit_test": 0.0142,
    "base_test": 0.0088,
    "lift_test": 1.6125,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "accumulation_3d__run_dn",
@@ -297,7 +1090,9 @@
    "hit_test": 0.0556,
    "base_test": 0.0364,
    "lift_test": 1.5245,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_low_vol__burst_up",
@@ -314,7 +1109,9 @@
    "hit_test": 0.0126,
    "base_test": 0.0088,
    "lift_test": 1.4249,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_high_vol__run_up",
@@ -331,7 +1128,9 @@
    "hit_test": 0.0699,
    "base_test": 0.0505,
    "lift_test": 1.3855,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_high__run_up",
@@ -348,7 +1147,9 @@
    "hit_test": 0.0676,
    "base_test": 0.0505,
    "lift_test": 1.3387,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_low_vol__run_up",
@@ -365,7 +1166,9 @@
    "hit_test": 0.067,
    "base_test": 0.0505,
    "lift_test": 1.3267,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakout_20d__burst_dn",
@@ -382,7 +1185,9 @@
    "hit_test": 0.0085,
    "base_test": 0.0066,
    "lift_test": 1.2911,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "dryup_then_spike__run_up",
@@ -399,7 +1204,9 @@
    "hit_test": 0.0645,
    "base_test": 0.0505,
    "lift_test": 1.2782,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "delivery_rise__burst_up",
@@ -416,7 +1223,9 @@
    "hit_test": 0.0109,
    "base_test": 0.0088,
    "lift_test": 1.2339,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_unwinding__run_up",
@@ -433,7 +1242,9 @@
    "hit_test": 0.0621,
    "base_test": 0.0505,
    "lift_test": 1.2307,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "iv_jump__run_dn",
@@ -450,7 +1261,9 @@
    "hit_test": 0.0444,
    "base_test": 0.0364,
    "lift_test": 1.2175,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_buildup__run_dn",
@@ -467,7 +1280,9 @@
    "hit_test": 0.0443,
    "base_test": 0.0364,
    "lift_test": 1.2162,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_covering__burst_up",
@@ -484,7 +1299,9 @@
    "hit_test": 0.0106,
    "base_test": 0.0088,
    "lift_test": 1.2072,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "distribution_3d__burst_up",
@@ -501,7 +1318,9 @@
    "hit_test": 0.0105,
    "base_test": 0.0088,
    "lift_test": 1.1949,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "nr7__run_up",
@@ -518,7 +1337,9 @@
    "hit_test": 0.0575,
    "base_test": 0.0505,
    "lift_test": 1.1384,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "iv_jump__burst_up",
@@ -535,7 +1356,9 @@
    "hit_test": 0.0099,
    "base_test": 0.0088,
    "lift_test": 1.1277,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_spike_3x__run_up",
@@ -552,7 +1375,9 @@
    "hit_test": 0.0569,
    "base_test": 0.0505,
    "lift_test": 1.1276,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_dryup__run_dn",
@@ -569,7 +1394,9 @@
    "hit_test": 0.0406,
    "base_test": 0.0364,
    "lift_test": 1.1149,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "oi_jump__run_up",
@@ -586,7 +1413,9 @@
    "hit_test": 0.0541,
    "base_test": 0.0505,
    "lift_test": 1.071,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "nr7__run_dn",
@@ -603,7 +1432,9 @@
    "hit_test": 0.039,
    "base_test": 0.0364,
    "lift_test": 1.0699,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_covering__burst_dn",
@@ -620,7 +1451,9 @@
    "hit_test": 0.007,
    "base_test": 0.0066,
    "lift_test": 1.0615,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_buildup__run_dn",
@@ -637,7 +1470,9 @@
    "hit_test": 0.0385,
    "base_test": 0.0364,
    "lift_test": 1.0576,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_covering__run_up",
@@ -654,7 +1489,9 @@
    "hit_test": 0.0528,
    "base_test": 0.0505,
    "lift_test": 1.0464,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_buildup__burst_up",
@@ -671,7 +1508,9 @@
    "hit_test": 0.0091,
    "base_test": 0.0088,
    "lift_test": 1.0323,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_buildup__burst_dn",
@@ -688,7 +1527,9 @@
    "hit_test": 0.0068,
    "base_test": 0.0066,
    "lift_test": 1.0292,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "delivery_rise__run_dn",
@@ -705,7 +1546,9 @@
    "hit_test": 0.0375,
    "base_test": 0.0364,
    "lift_test": 1.029,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_buildup__burst_dn",
@@ -722,7 +1565,9 @@
    "hit_test": 0.0067,
    "base_test": 0.0066,
    "lift_test": 1.0218,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakdown_20d__run_up",
@@ -739,7 +1584,9 @@
    "hit_test": 0.0515,
    "base_test": 0.0505,
    "lift_test": 1.0202,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_buildup__burst_up",
@@ -756,7 +1603,9 @@
    "hit_test": 0.0085,
    "base_test": 0.0088,
    "lift_test": 0.9617,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_high_vol__run_dn",
@@ -773,7 +1622,9 @@
    "hit_test": 0.035,
    "base_test": 0.0364,
    "lift_test": 0.9595,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_buildup__run_up",
@@ -790,7 +1641,9 @@
    "hit_test": 0.0467,
    "base_test": 0.0505,
    "lift_test": 0.926,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakdown_20d__burst_dn",
@@ -807,7 +1660,9 @@
    "hit_test": 0.0061,
    "base_test": 0.0066,
    "lift_test": 0.9224,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_buildup__run_up",
@@ -824,7 +1679,9 @@
    "hit_test": 0.0449,
    "base_test": 0.0505,
    "lift_test": 0.8889,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "compression__run_up",
@@ -841,7 +1698,9 @@
    "hit_test": 0.0447,
    "base_test": 0.0505,
    "lift_test": 0.8851,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_unwinding__run_dn",
@@ -858,7 +1717,9 @@
    "hit_test": 0.0321,
    "base_test": 0.0364,
    "lift_test": 0.8802,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_dryup__run_up",
@@ -875,7 +1736,9 @@
    "hit_test": 0.0439,
    "base_test": 0.0505,
    "lift_test": 0.8707,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_unwinding__burst_dn",
@@ -892,7 +1755,9 @@
    "hit_test": 0.0056,
    "base_test": 0.0066,
    "lift_test": 0.8559,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "nr7__burst_dn",
@@ -909,7 +1774,9 @@
    "hit_test": 0.0054,
    "base_test": 0.0066,
    "lift_test": 0.8275,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "dryup_then_spike__run_dn",
@@ -926,7 +1793,9 @@
    "hit_test": 0.0296,
    "base_test": 0.0364,
    "lift_test": 0.8114,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakdown_20d__burst_up",
@@ -943,7 +1812,9 @@
    "hit_test": 0.0071,
    "base_test": 0.0088,
    "lift_test": 0.8019,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_dryup__burst_dn",
@@ -960,7 +1831,9 @@
    "hit_test": 0.0051,
    "base_test": 0.0066,
    "lift_test": 0.7756,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_low__burst_up",
@@ -977,7 +1850,9 @@
    "hit_test": 0.0067,
    "base_test": 0.0088,
    "lift_test": 0.7604,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "short_covering__run_dn",
@@ -994,7 +1869,9 @@
    "hit_test": 0.0277,
    "base_test": 0.0364,
    "lift_test": 0.7603,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_low__run_dn",
@@ -1011,7 +1888,9 @@
    "hit_test": 0.0273,
    "base_test": 0.0364,
    "lift_test": 0.7481,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "long_unwinding__burst_up",
@@ -1028,7 +1907,9 @@
    "hit_test": 0.0066,
    "base_test": 0.0088,
    "lift_test": 0.744,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_dryup__burst_up",
@@ -1045,7 +1926,9 @@
    "hit_test": 0.0065,
    "base_test": 0.0088,
    "lift_test": 0.743,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "oi_jump__run_dn",
@@ -1062,7 +1945,9 @@
    "hit_test": 0.027,
    "base_test": 0.0364,
    "lift_test": 0.7417,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakout_20d__run_up",
@@ -1079,7 +1964,9 @@
    "hit_test": 0.0364,
    "base_test": 0.0505,
    "lift_test": 0.7221,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_low__run_up",
@@ -1096,7 +1983,9 @@
    "hit_test": 0.0362,
    "base_test": 0.0505,
    "lift_test": 0.7181,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakout_20d__run_dn",
@@ -1113,7 +2002,9 @@
    "hit_test": 0.0251,
    "base_test": 0.0364,
    "lift_test": 0.6876,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "breakdown_20d__run_dn",
@@ -1130,7 +2021,9 @@
    "hit_test": 0.0247,
    "base_test": 0.0364,
    "lift_test": 0.6783,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "vol_spike_3x__run_dn",
@@ -1147,7 +2040,9 @@
    "hit_test": 0.0244,
    "base_test": 0.0364,
    "lift_test": 0.6693,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "nr7__burst_up",
@@ -1164,7 +2059,9 @@
    "hit_test": 0.0054,
    "base_test": 0.0088,
    "lift_test": 0.6166,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_low__burst_dn",
@@ -1181,7 +2078,9 @@
    "hit_test": 0.004,
    "base_test": 0.0066,
    "lift_test": 0.6124,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "distribution_3d__run_dn",
@@ -1198,7 +2097,9 @@
    "hit_test": 0.0217,
    "base_test": 0.0364,
    "lift_test": 0.5965,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "delivery_rise__run_up",
@@ -1215,7 +2116,9 @@
    "hit_test": 0.025,
    "base_test": 0.0505,
    "lift_test": 0.4953,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "close_near_low_vol__run_dn",
@@ -1232,7 +2135,9 @@
    "hit_test": 0.0134,
    "base_test": 0.0364,
    "lift_test": 0.3675,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "distribution_3d__run_up",
@@ -1249,7 +2154,9 @@
    "hit_test": 0.0109,
    "base_test": 0.0505,
    "lift_test": 0.2154,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_high__run_dn",
@@ -1266,7 +2173,9 @@
    "hit_test": 0.0,
    "base_test": 0.0364,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "accumulation_3d__run_up",
@@ -1283,7 +2192,9 @@
    "hit_test": 0.0,
    "base_test": 0.0505,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "pcr_high__burst_dn",
@@ -1300,7 +2211,9 @@
    "hit_test": 0.0,
    "base_test": 0.0066,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "accumulation_3d__burst_up",
@@ -1317,7 +2230,9 @@
    "hit_test": 0.0,
    "base_test": 0.0088,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "compression__burst_dn",
@@ -1334,7 +2249,9 @@
    "hit_test": 0.0,
    "base_test": 0.0066,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "delivery_rise__burst_dn",
@@ -1351,7 +2268,9 @@
    "hit_test": 0.0,
    "base_test": 0.0066,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   },
   {
    "id": "accumulation_3d__burst_dn",
@@ -1368,7 +2287,9 @@
    "hit_test": 0.0,
    "base_test": 0.0066,
    "lift_test": 0.0,
-   "passed": false
+   "passed": false,
+   "combo": false,
+   "opposite_hit_test": null
   }
  ]
 }
