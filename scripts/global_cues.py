@@ -3,7 +3,7 @@
 TradeSutra morning cues (own code, Python standard library only).
 
 Runs on GitHub Actions at about 8:40 AM IST, Monday to Friday, and writes data/global.json:
-  gift_pct  GIFT Nifty % change, from NSE's public market-status feed
+  gift_pct  GIFT Nifty % change, from NSE's public market-status feed, else NSE's GIFT Nifty feed
   us_pct    US index futures % change (average of S&P 500 and Nasdaq 100 futures), from Yahoo Finance's chart feed
 A source that does not answer gives null, so the app simply leaves that cue out.
 """
@@ -40,21 +40,47 @@ def sane(x):
     return round(x, 2) if x == x and abs(x) < 20 else None
 
 
-def gift():
-    get("https://www.nseindia.com/", "text/html")
-    time.sleep(2)
-    obj = json.loads(get("https://www.nseindia.com/api/marketStatus", referer="https://www.nseindia.com/"))
-    g = obj.get("giftnifty") if isinstance(obj, dict) else None
+def pct_of(g, pct_key, last_key, chg_key):
     if not isinstance(g, dict):
         return None
-    pct = sane(g.get("PERCHANGE"))
+    pct = sane(g.get(pct_key))
     if pct is None:
-        last, chg = g.get("LASTPRICE"), g.get("DAYCHANGE")
         try:
-            pct = sane(float(chg) / (float(last) - float(chg)) * 100)
+            last, chg = float(g.get(last_key)), float(g.get(chg_key))
+            pct = sane(chg / (last - chg) * 100)
         except (TypeError, ValueError, ZeroDivisionError):
             pct = None
     return pct
+
+
+def gift():
+    """Returns (pct, source). Tries NSE's market-status feed, then NSE's GIFT Nifty feed."""
+    get("https://www.nseindia.com/", "text/html")
+    time.sleep(2)
+    try:
+        obj = json.loads(get("https://www.nseindia.com/api/marketStatus", referer="https://www.nseindia.com/"))
+        g = obj.get("giftnifty") if isinstance(obj, dict) else None
+        print("marketStatus keys:", sorted(obj)[:12] if isinstance(obj, dict) else type(obj).__name__)
+        pct = pct_of(g, "PERCHANGE", "LASTPRICE", "DAYCHANGE")
+        if pct is not None:
+            return pct, "NSE market status"
+    except Exception as e:  # noqa: BLE001
+        print("marketStatus failed:", type(e).__name__)
+    time.sleep(2)
+    try:
+        get("https://www.nseindia.com/option-chain", "text/html")
+        time.sleep(2)
+        obj = json.loads(get("https://www.nseindia.com/api/NextApi/apiClient?functionName=getGiftNifty",
+                             referer="https://www.nseindia.com/option-chain"))
+        d = obj.get("data") if isinstance(obj, dict) else None
+        g = d.get("giftNifty") if isinstance(d, dict) else None
+        print("getGiftNifty keys:", sorted(g)[:12] if isinstance(g, dict) else type(d).__name__)
+        pct = pct_of(g, "perchange", "lastprice", "daychange")
+        if pct is not None:
+            return pct, "NSE GIFT Nifty feed"
+    except Exception as e:  # noqa: BLE001
+        print("getGiftNifty failed:", type(e).__name__)
+    return None, "unavailable"
 
 
 def future(sym):
@@ -73,8 +99,7 @@ def main():
     now = dt.datetime.now(IST)
     out = {"day": now.date().isoformat(), "time": now.strftime("%H:%M IST"), "gift_pct": None, "us_pct": None, "gift_source": ""}
     try:
-        out["gift_pct"] = gift()
-        out["gift_source"] = "NSE market status" if out["gift_pct"] is not None else "unavailable"
+        out["gift_pct"], out["gift_source"] = gift()
     except Exception as e:  # noqa: BLE001
         print("gift failed:", type(e).__name__)
         out["gift_source"] = "unavailable"
