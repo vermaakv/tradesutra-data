@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "items": [
   {
    "index": "NIFTY",
    "condition": "all days",
-   "cases": 492,
-   "gap_up_pct": 24.8,
-   "flat_pct": 53.9,
-   "gap_down_pct": 21.3
+   "cases": 493,
+   "gap_up_pct": 24.7,
+   "flat_pct": 53.8,
+   "gap_down_pct": 21.5
   },
   {
    "index": "NIFTY",
@@ -93,10 +93,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "all days",
-   "cases": 492,
-   "gap_up_pct": 23.0,
-   "flat_pct": 52.2,
-   "gap_down_pct": 24.8
+   "cases": 493,
+   "gap_up_pct": 22.9,
+   "flat_pct": 52.1,
+   "gap_down_pct": 24.9
   },
   {
    "index": "BANKNIFTY",
@@ -125,10 +125,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "closed in bottom 20% of day range",
-   "cases": 106,
-   "gap_up_pct": 18.9,
-   "flat_pct": 49.1,
-   "gap_down_pct": 32.1
+   "cases": 107,
+   "gap_up_pct": 18.7,
+   "flat_pct": 48.6,
+   "gap_down_pct": 32.7
   },
   {
    "index": "BANKNIFTY",
