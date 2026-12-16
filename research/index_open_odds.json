@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "items": [
   {
    "index": "NIFTY",
    "condition": "all days",
-   "cases": 491,
-   "gap_up_pct": 24.6,
-   "flat_pct": 54.0,
-   "gap_down_pct": 21.4
+   "cases": 492,
+   "gap_up_pct": 24.8,
+   "flat_pct": 53.9,
+   "gap_down_pct": 21.3
   },
   {
    "index": "NIFTY",
@@ -69,18 +69,18 @@
   {
    "index": "NIFTY",
    "condition": "PCR 0.8 or less",
-   "cases": 205,
-   "gap_up_pct": 23.4,
-   "flat_pct": 51.7,
-   "gap_down_pct": 24.9
+   "cases": 206,
+   "gap_up_pct": 23.8,
+   "flat_pct": 51.5,
+   "gap_down_pct": 24.8
   },
   {
    "index": "NIFTY",
    "condition": "ATM IV up 10% or more",
-   "cases": 127,
-   "gap_up_pct": 28.3,
-   "flat_pct": 50.4,
-   "gap_down_pct": 21.3
+   "cases": 128,
+   "gap_up_pct": 28.9,
+   "flat_pct": 50.0,
+   "gap_down_pct": 21.1
   },
   {
    "index": "NIFTY",
@@ -93,9 +93,9 @@
   {
    "index": "BANKNIFTY",
    "condition": "all days",
-   "cases": 491,
+   "cases": 492,
    "gap_up_pct": 23.0,
-   "flat_pct": 52.1,
+   "flat_pct": 52.2,
    "gap_down_pct": 24.8
   },
   {
