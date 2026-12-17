@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "items": [
   {
    "index": "NIFTY",
    "condition": "all days",
-   "cases": 493,
+   "cases": 494,
    "gap_up_pct": 24.7,
-   "flat_pct": 53.8,
-   "gap_down_pct": 21.5
+   "flat_pct": 53.6,
+   "gap_down_pct": 21.7
   },
   {
    "index": "NIFTY",
@@ -37,10 +37,10 @@
   {
    "index": "NIFTY",
    "condition": "closed in bottom 20% of day range",
-   "cases": 115,
-   "gap_up_pct": 26.1,
-   "flat_pct": 50.4,
-   "gap_down_pct": 23.5
+   "cases": 116,
+   "gap_up_pct": 25.9,
+   "flat_pct": 50.0,
+   "gap_down_pct": 24.1
   },
   {
    "index": "NIFTY",
@@ -69,10 +69,10 @@
   {
    "index": "NIFTY",
    "condition": "PCR 0.8 or less",
-   "cases": 206,
-   "gap_up_pct": 23.8,
-   "flat_pct": 51.5,
-   "gap_down_pct": 24.8
+   "cases": 207,
+   "gap_up_pct": 23.7,
+   "flat_pct": 51.2,
+   "gap_down_pct": 25.1
   },
   {
    "index": "NIFTY",
@@ -93,9 +93,9 @@
   {
    "index": "BANKNIFTY",
    "condition": "all days",
-   "cases": 493,
+   "cases": 494,
    "gap_up_pct": 22.9,
-   "flat_pct": 52.1,
+   "flat_pct": 52.2,
    "gap_down_pct": 24.9
   },
   {
@@ -109,10 +109,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "day closed down 1% or more",
-   "cases": 53,
-   "gap_up_pct": 35.8,
-   "flat_pct": 28.3,
-   "gap_down_pct": 35.8
+   "cases": 54,
+   "gap_up_pct": 35.2,
+   "flat_pct": 29.6,
+   "gap_down_pct": 35.2
   },
   {
    "index": "BANKNIFTY",
@@ -125,10 +125,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "closed in bottom 20% of day range",
-   "cases": 107,
-   "gap_up_pct": 18.7,
-   "flat_pct": 48.6,
-   "gap_down_pct": 32.7
+   "cases": 108,
+   "gap_up_pct": 18.5,
+   "flat_pct": 49.1,
+   "gap_down_pct": 32.4
   },
   {
    "index": "BANKNIFTY",
@@ -157,10 +157,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "PCR 0.8 or less",
-   "cases": 123,
-   "gap_up_pct": 26.0,
-   "flat_pct": 43.1,
-   "gap_down_pct": 30.9
+   "cases": 124,
+   "gap_up_pct": 25.8,
+   "flat_pct": 43.5,
+   "gap_down_pct": 30.6
   },
   {
    "index": "BANKNIFTY",
@@ -181,10 +181,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "spot 1% or more below max pain",
-   "cases": 137,
-   "gap_up_pct": 32.1,
-   "flat_pct": 35.8,
-   "gap_down_pct": 32.1
+   "cases": 138,
+   "gap_up_pct": 31.9,
+   "flat_pct": 36.2,
+   "gap_down_pct": 31.9
   }
  ]
 }
