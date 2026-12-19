@@ -143,6 +143,30 @@ def collect_deals():
     return fresh, ok
 
 
+def merge_deals(rows, cutoff):
+    """One row per deal, newest first.
+
+    v1.0: NSE sometimes lists the same trade in both the bulk and the block file. Rows with the same
+    date, symbol, client, side, quantity and price are one deal; it is kept once with kind
+    "Bulk+Block" so the app does not count it twice.
+    """
+    by_key = {}
+    for d in rows:
+        if not isinstance(d, dict) or not isinstance(d.get("date"), str) or d["date"] < cutoff:
+            continue
+        key = "|".join(str(d.get(k)) for k in ("date", "symbol", "client", "buy", "qty", "price")).upper()
+        have = by_key.get(key)
+        if have is None:
+            by_key[key] = dict(d)
+            continue
+        kinds = set(str(have.get("kind", "")).split("+")) | set(str(d.get("kind", "")).split("+"))
+        kinds.discard("")
+        have["kind"] = "+".join(k for k in ("Bulk", "Block") if k in kinds) or have.get("kind", "")
+    merged = list(by_key.values())
+    merged.sort(key=lambda d: d["date"], reverse=True)
+    return merged
+
+
 # ---------------------------------------------------------------- FII/DII
 
 def collect_fiidii():
@@ -178,15 +202,7 @@ def main():
 
     fresh, ok = collect_deals()
     old = load("deals.json")
-    seen, merged = set(), []
-    for d in fresh + (old if isinstance(old, list) else []):
-        if not isinstance(d, dict) or not isinstance(d.get("date"), str) or d["date"] < cutoff:
-            continue
-        key = "|".join(str(d.get(k)) for k in ("date", "symbol", "client", "buy", "qty", "price", "kind"))
-        if key not in seen:
-            seen.add(key)
-            merged.append(d)
-    merged.sort(key=lambda d: d["date"], reverse=True)
+    merged = merge_deals(fresh + (old if isinstance(old, list) else []), cutoff)
     save("deals.json", merged)
     if not ok:
         status["deals"] = "NSE deal files could not be downloaded"

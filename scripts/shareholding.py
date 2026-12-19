@@ -109,15 +109,42 @@ def num(s):
         return None
 
 
-def month_end(label):
+QUARTER_MONTHS = (3, 6, 9, 12)
+# Labels rejected by month_end (future or not a quarter end), counted for the status file.
+REJECTED = {"future": 0, "not_quarter_end": 0}
+
+
+def month_end(label, today=None):
+    """Quarter-end date for a Screener column label such as "Sep 2026".
+
+    v1.0: a label that is not a quarter end (Mar, Jun, Sep, Dec) or lies in the future is rejected
+    and counted, so a stray filing date can no longer pass as the newest quarter.
+    """
     p = label.strip().lower().split()
     if len(p) != 2 or p[0][:3] not in MONTHS or not p[1].isdigit():
         return None
     y, m = int(p[1]), MONTHS.index(p[0][:3]) + 1
     if not 1990 <= y <= 2100:
         return None
+    if m not in QUARTER_MONTHS:
+        REJECTED["not_quarter_end"] += 1
+        return None
     nxt = dt.date(y + (m == 12), m % 12 + 1, 1)
-    return (nxt - dt.timedelta(days=1)).isoformat()
+    end = nxt - dt.timedelta(days=1)
+    if end > (today or dt.datetime.now(IST).date()):
+        REJECTED["future"] += 1
+        return None
+    return end.isoformat()
+
+
+def valid_quarter(d, today=None):
+    """True for an ISO date that is a past (or today's) quarter end."""
+    try:
+        x = dt.date.fromisoformat(str(d))
+    except ValueError:
+        return False
+    nxt = x + dt.timedelta(days=1)
+    return x.month in QUARTER_MONTHS and nxt.day == 1 and x <= (today or dt.datetime.now(IST).date())
 
 
 def clean(s):
@@ -225,6 +252,12 @@ def main():
     syms, lists_ok = company_list()
     if lists_ok == 0:
         syms = list(dict.fromkeys(syms + sorted(companies)))
+    # v1.0: companies saved earlier with a bad latest date (future or not a quarter end) are dropped,
+    # so they are read again, and the newest quarter is worked out from good dates only.
+    bad = [s for s, c in companies.items() if not valid_quarter(c.get("date", ""), now.date())]
+    for s in bad:
+        companies.pop(s, None)
+        read_at.pop(s, None)
     newest = max((c.get("date", "") for c in companies.values()), default="")
 
     def priority(s):
@@ -278,6 +311,8 @@ def main():
     save("holders_ids.json", ids_all)
     status = {"updated": now.strftime("%Y-%m-%d %H:%M IST"), "listed": len(syms), "index_lists_ok": lists_ok,
               "read_this_run": done, "failed": failed, "companies": len(companies), "stopped": stop,
+              "dropped_bad_dates": len(bad), "rejected_labels": dict(REJECTED),
+              "left_to_read": sum(1 for x in syms if x not in companies or companies[x].get("date", "") < newest),
               "minutes": round((time.time() - start) / 60, 1)}
     save("holders_status.json", status)
     print(json.dumps(status))

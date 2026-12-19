@@ -1,10 +1,12 @@
 name: Weekly shareholding
 
-# Saturday 9:00 AM IST = 03:30 UTC. Can also be started by hand from the Actions tab
-# (tick "trendlyne" once to run the one-time Trendlyne reachability check).
+# Saturday 9:00 AM IST = 03:30 UTC, plus Sunday, Tuesday and Thursday at the same time (v1.0):
+# one run reads about 200 companies in 45 minutes, so four runs cover all ~794 each week. Each run
+# carries on where the last stopped (oldest read first). Can also be started by hand from the
+# Actions tab (tick "trendlyne" once to run the one-time Trendlyne reachability check).
 on:
   schedule:
-    - cron: "30 3 * * 6"
+    - cron: "30 3 * * 0,2,4,6"
   workflow_dispatch:
     inputs:
       trendlyne:
