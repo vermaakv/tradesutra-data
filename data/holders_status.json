@@ -1,1 +1,1 @@
-{"companies":378,"failed":0,"index_lists_ok":2,"listed":794,"minutes":45.1,"read_this_run":191,"stopped":"time limit (45 min)","updated":"2026-12-19 15:00 IST"}
+{"companies":551,"dropped_bad_dates":12,"failed":0,"index_lists_ok":2,"left_to_read":254,"listed":794,"minutes":45.2,"read_this_run":195,"rejected_labels":{"future":31,"not_quarter_end":169},"stopped":"time limit (45 min)","updated":"2026-12-20 15:12 IST"}
