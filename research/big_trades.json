@@ -1,18 +1,1218 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-21T21:49:30Z",
- "date": "2026-12-21",
+ "generated_at": "2026-12-22T20:00:40Z",
+ "date": "2026-12-22",
  "rule": "Each bulk/block deal = a call in its direction; enter next open, exit close 20 sessions later, delivery charges 0.34%. Client PROVEN = 20+ calls, 55%+ wins, avg net > 0.",
- "price_days": 61,
+ "price_days": 122,
  "items": [
+  {
+   "date": "2026-12-21",
+   "symbol": "ADANIENT",
+   "client": "GOLDMAN SACHS TRUST II GOLDMAN SACHS GQG PARTNERS INTL OPPORTUNITIES FUND",
+   "side": "SELL",
+   "value_cr": 4837.5,
+   "kind": "Bulk",
+   "move_since_pct": 0.43,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ADANIENT",
+   "client": "GQG PARTNERS EMERGING MARKETS EQUITY FUND",
+   "side": "SELL",
+   "value_cr": 1864.6,
+   "kind": "Bulk",
+   "move_since_pct": 0.43,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ANURAS",
+   "client": "JAINAM BROKING LIMITED",
+   "side": "SELL",
+   "value_cr": 91.3,
+   "kind": "Bulk",
+   "move_since_pct": 6.56,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "CROMPTON",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "SELL",
+   "value_cr": 88.5,
+   "kind": "Bulk",
+   "move_since_pct": 0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "CROMPTON",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "BUY",
+   "value_cr": 88.4,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "NAZARA",
+   "client": "THAKKAR NILESHKUMAR FARSHURAM HUF",
+   "side": "SELL",
+   "value_cr": 81.6,
+   "kind": "Bulk",
+   "move_since_pct": 2.86,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 54.1,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 53.9,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "BUY",
+   "value_cr": 51.4,
+   "kind": "Bulk",
+   "move_since_pct": -20.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "HUBTOWN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "SELL",
+   "value_cr": 43.8,
+   "kind": "Bulk",
+   "move_since_pct": 20.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "AGIIL",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "SELL",
+   "value_cr": 39.6,
+   "kind": "Bulk",
+   "move_since_pct": 21.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "AGIIL",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "BUY",
+   "value_cr": 39.4,
+   "kind": "Bulk",
+   "move_since_pct": -21.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "NAZARA",
+   "client": "THAKKAR NILESHKUMAR FARSHURAM HUF",
+   "side": "BUY",
+   "value_cr": 33.3,
+   "kind": "Bulk",
+   "move_since_pct": -2.86,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 30.6,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONIXSOLAR",
+   "client": "ONIX RENEWABLE LIMITED",
+   "side": "BUY",
+   "value_cr": 28.8,
+   "kind": "Bulk",
+   "move_since_pct": -0.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "value_cr": 28.4,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "value_cr": 28.0,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONIXSOLAR",
+   "client": "ABHISHEK ASHVINBHAI KAMDAR",
+   "side": "SELL",
+   "value_cr": 25.7,
+   "kind": "Bulk",
+   "move_since_pct": 0.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "HUBTOWN",
+   "client": "DEALMONEY COMMODITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 25.1,
+   "kind": "Bulk",
+   "move_since_pct": -20.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "SEJALBEN RAKESHKUMAR RATHOD",
+   "side": "SELL",
+   "value_cr": 23.4,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 23.3,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 23.3,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 22.9,
+   "kind": "Bulk",
+   "move_since_pct": 6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 22.8,
+   "kind": "Bulk",
+   "move_since_pct": -6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONIXSOLAR",
+   "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
+   "side": "SELL",
+   "value_cr": 22.0,
+   "kind": "Bulk",
+   "move_since_pct": 0.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "value_cr": 18.4,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "value_cr": 18.4,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 17.9,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 17.9,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 17.5,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "value_cr": 17.4,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "value_cr": 17.4,
+   "kind": "Bulk",
+   "move_since_pct": 2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVKAGRO",
+   "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
+   "side": "SELL",
+   "value_cr": 17.2,
+   "kind": "Bulk",
+   "move_since_pct": null,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "value_cr": 17.1,
+   "kind": "Bulk",
+   "move_since_pct": 0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "value_cr": 17.1,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "value_cr": 16.8,
+   "kind": "Bulk",
+   "move_since_pct": 6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "value_cr": 16.7,
+   "kind": "Bulk",
+   "move_since_pct": -6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVKAGRO",
+   "client": "ONIX RENEWABLE LIMITED",
+   "side": "BUY",
+   "value_cr": 16.6,
+   "kind": "Bulk",
+   "move_since_pct": null,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "value_cr": 16.6,
+   "kind": "Bulk",
+   "move_since_pct": 0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "value_cr": 16.3,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONIXSOLAR",
+   "client": "ABHISHEK ASHVINBHAI KAMDAR",
+   "side": "BUY",
+   "value_cr": 15.8,
+   "kind": "Bulk",
+   "move_since_pct": -0.03,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "IVALUE",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 15.4,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONEPOINT",
+   "client": "RENU GOYAL",
+   "side": "SELL",
+   "value_cr": 13.3,
+   "kind": "Bulk",
+   "move_since_pct": 2.45,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 13.0,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 12.9,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 12.7,
+   "kind": "Bulk",
+   "move_since_pct": 0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "value_cr": 12.6,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 12.6,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 12.6,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 12.6,
+   "kind": "Bulk",
+   "move_since_pct": 0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "value_cr": 12.3,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "HJS SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 12.3,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "HJS SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 12.3,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 12.0,
+   "kind": "Bulk",
+   "move_since_pct": 6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 12.0,
+   "kind": "Bulk",
+   "move_since_pct": -6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 11.8,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 11.7,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MVELECTRO",
+   "client": "DEVARAJULU SATHYAMOORTHI",
+   "side": "SELL",
+   "value_cr": 11.1,
+   "kind": "Bulk",
+   "move_since_pct": -0.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 10.6,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 10.5,
+   "kind": "Bulk",
+   "move_since_pct": -21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "SHALPAINTS",
+   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 10.5,
+   "kind": "Bulk",
+   "move_since_pct": 21.22,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "GUJVICTORY",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 9.9,
+   "kind": "Bulk",
+   "move_since_pct": 0.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ONEPOINT",
+   "client": "RENU GOYAL",
+   "side": "BUY",
+   "value_cr": 9.9,
+   "kind": "Bulk",
+   "move_since_pct": -2.45,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "COMSYN",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "SELL",
+   "value_cr": 9.0,
+   "kind": "Bulk",
+   "move_since_pct": 20.18,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 8.4,
+   "kind": "Bulk",
+   "move_since_pct": 6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 8.4,
+   "kind": "Bulk",
+   "move_since_pct": -6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "value_cr": 8.1,
+   "kind": "Bulk",
+   "move_since_pct": 6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "KALAMANDIR",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "value_cr": 8.1,
+   "kind": "Bulk",
+   "move_since_pct": -6.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "QUICKHEAL",
+   "client": "D3 STOCK VISION LLP",
+   "side": "SELL",
+   "value_cr": 8.0,
+   "kind": "Bulk",
+   "move_since_pct": -0.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "JSIPL",
+   "client": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+   "side": "SELL",
+   "value_cr": 7.8,
+   "kind": "Bulk",
+   "move_since_pct": 3.4,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MEHTAHITEC",
+   "client": "GOLDENDUNES LAND DEVELOPERS PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 7.6,
+   "kind": "Bulk",
+   "move_since_pct": -2.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "QUICKHEAL",
+   "client": "D3 STOCK VISION LLP",
+   "side": "BUY",
+   "value_cr": 7.1,
+   "kind": "Bulk",
+   "move_since_pct": 0.0,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MEHTAHITEC",
+   "client": "SUNRISE INVESTMENT OPPORTUNITIES FUND",
+   "side": "SELL",
+   "value_cr": 6.8,
+   "kind": "Bulk",
+   "move_since_pct": 2.07,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "GUJVICTORY",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 6.7,
+   "kind": "Bulk",
+   "move_since_pct": -0.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "TANAA",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 6.3,
+   "kind": "Bulk",
+   "move_since_pct": 2.17,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "TANAA",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 6.3,
+   "kind": "Bulk",
+   "move_since_pct": -2.17,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "FEDDERSHOL",
+   "client": "SKYLINE INVESTMENTS PRIVATE LIMITED",
+   "side": "BUY",
+   "value_cr": 5.5,
+   "kind": "Bulk",
+   "move_since_pct": -2.72,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "JSIPL",
+   "client": "NEOMILE GROWTH FUND - SERIES I",
+   "side": "BUY",
+   "value_cr": 5.4,
+   "kind": "Bulk",
+   "move_since_pct": -3.4,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MKJEWELS",
+   "client": "MANUJA GAUTAM SHROFF",
+   "side": "BUY",
+   "value_cr": 5.2,
+   "kind": "Bulk",
+   "move_since_pct": -1.43,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "HUBTOWN",
+   "client": "DEALMONEY COMMODITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "value_cr": 5.1,
+   "kind": "Bulk",
+   "move_since_pct": 20.12,
+   "client_record": {
+    "calls": 0,
+    "win_pct": null,
+    "avg_net_pct": null,
+    "label": "THIN_DATA"
+   }
+  },
   {
    "date": "2026-12-18",
    "symbol": "LENSKART",
    "client": "STEADVIEW CAPITAL MAURITIUS LIMITED",
    "side": "SELL",
    "value_cr": 817.9,
-   "kind": "Bulk",
-   "move_since_pct": 1.66,
+   "kind": "Bulk+Block",
+   "move_since_pct": 1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -27,7 +1227,7 @@
    "side": "SELL",
    "value_cr": 222.7,
    "kind": "Bulk",
-   "move_since_pct": 6.32,
+   "move_since_pct": 5.78,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -42,7 +1242,7 @@
    "side": "BUY",
    "value_cr": 220.3,
    "kind": "Bulk",
-   "move_since_pct": -6.32,
+   "move_since_pct": -5.78,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -57,7 +1257,7 @@
    "side": "BUY",
    "value_cr": 142.0,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -72,7 +1272,7 @@
    "side": "BUY",
    "value_cr": 141.5,
    "kind": "Bulk",
-   "move_since_pct": -4.08,
+   "move_since_pct": -5.7,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -87,7 +1287,7 @@
    "side": "SELL",
    "value_cr": 108.2,
    "kind": "Bulk",
-   "move_since_pct": 4.08,
+   "move_since_pct": 5.7,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -102,7 +1302,7 @@
    "side": "BUY",
    "value_cr": 108.1,
    "kind": "Bulk",
-   "move_since_pct": -4.08,
+   "move_since_pct": -5.7,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -117,7 +1317,7 @@
    "side": "BUY",
    "value_cr": 92.3,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -132,7 +1332,7 @@
    "side": "BUY",
    "value_cr": 92.3,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -147,7 +1347,7 @@
    "side": "SELL",
    "value_cr": 90.6,
    "kind": "Bulk",
-   "move_since_pct": 4.08,
+   "move_since_pct": 5.7,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -162,7 +1362,7 @@
    "side": "BUY",
    "value_cr": 90.5,
    "kind": "Bulk",
-   "move_since_pct": -4.08,
+   "move_since_pct": -5.7,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -177,7 +1377,7 @@
    "side": "SELL",
    "value_cr": 83.6,
    "kind": "Block",
-   "move_since_pct": 1.66,
+   "move_since_pct": 1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -192,7 +1392,7 @@
    "side": "BUY",
    "value_cr": 81.5,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -207,7 +1407,7 @@
    "side": "BUY",
    "value_cr": 80.0,
    "kind": "Bulk",
-   "move_since_pct": -0.95,
+   "move_since_pct": -20.76,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -222,7 +1422,7 @@
    "side": "SELL",
    "value_cr": 78.5,
    "kind": "Bulk",
-   "move_since_pct": 0.95,
+   "move_since_pct": 20.76,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -237,7 +1437,7 @@
    "side": "BUY",
    "value_cr": 78.1,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -252,7 +1452,7 @@
    "side": "BUY",
    "value_cr": 67.5,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -267,7 +1467,7 @@
    "side": "BUY",
    "value_cr": 56.8,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -282,7 +1482,7 @@
    "side": "BUY",
    "value_cr": 49.7,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -297,7 +1497,7 @@
    "side": "BUY",
    "value_cr": 46.9,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -312,7 +1512,7 @@
    "side": "BUY",
    "value_cr": 39.8,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -327,7 +1527,7 @@
    "side": "SELL",
    "value_cr": 37.5,
    "kind": "Bulk",
-   "move_since_pct": 2.76,
+   "move_since_pct": 5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -342,7 +1542,7 @@
    "side": "BUY",
    "value_cr": 37.5,
    "kind": "Bulk",
-   "move_since_pct": -2.76,
+   "move_since_pct": -5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -357,7 +1557,7 @@
    "side": "BUY",
    "value_cr": 35.5,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -372,7 +1572,7 @@
    "side": "SELL",
    "value_cr": 35.0,
    "kind": "Bulk",
-   "move_since_pct": 4.55,
+   "move_since_pct": 6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -387,7 +1587,7 @@
    "side": "BUY",
    "value_cr": 35.0,
    "kind": "Bulk",
-   "move_since_pct": -4.55,
+   "move_since_pct": -6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -402,7 +1602,7 @@
    "side": "BUY",
    "value_cr": 34.8,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -417,7 +1617,7 @@
    "side": "BUY",
    "value_cr": 34.4,
    "kind": "Bulk",
-   "move_since_pct": 0.11,
+   "move_since_pct": -19.91,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -432,7 +1632,7 @@
    "side": "SELL",
    "value_cr": 31.1,
    "kind": "Bulk",
-   "move_since_pct": -0.11,
+   "move_since_pct": 19.91,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -447,7 +1647,7 @@
    "side": "BUY",
    "value_cr": 30.9,
    "kind": "Bulk",
-   "move_since_pct": 0.11,
+   "move_since_pct": -19.91,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -462,7 +1662,7 @@
    "side": "SELL",
    "value_cr": 28.0,
    "kind": "Bulk",
-   "move_since_pct": 2.76,
+   "move_since_pct": 5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -477,7 +1677,7 @@
    "side": "BUY",
    "value_cr": 28.0,
    "kind": "Bulk",
-   "move_since_pct": -2.76,
+   "move_since_pct": -5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -492,7 +1692,7 @@
    "side": "SELL",
    "value_cr": 27.7,
    "kind": "Bulk",
-   "move_since_pct": 2.76,
+   "move_since_pct": 5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -507,7 +1707,7 @@
    "side": "BUY",
    "value_cr": 27.7,
    "kind": "Bulk",
-   "move_since_pct": -2.76,
+   "move_since_pct": -5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -521,8 +1721,8 @@
    "client": "MAHINDRA  MANULIFE MUTUAL FUND SMALL CAP FUND",
    "side": "BUY",
    "value_cr": 27.6,
-   "kind": "Bulk",
-   "move_since_pct": 1.26,
+   "kind": "Bulk+Block",
+   "move_since_pct": -0.62,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -536,8 +1736,8 @@
    "client": "ARCHANA GOYAL",
    "side": "SELL",
    "value_cr": 27.6,
-   "kind": "Bulk",
-   "move_since_pct": -1.26,
+   "kind": "Bulk+Block",
+   "move_since_pct": 0.62,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -552,7 +1752,7 @@
    "side": "BUY",
    "value_cr": 27.1,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -567,7 +1767,7 @@
    "side": "SELL",
    "value_cr": 26.6,
    "kind": "Bulk",
-   "move_since_pct": 5.18,
+   "move_since_pct": 14.17,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -582,7 +1782,7 @@
    "side": "BUY",
    "value_cr": 26.6,
    "kind": "Bulk",
-   "move_since_pct": -5.18,
+   "move_since_pct": -14.17,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -597,7 +1797,7 @@
    "side": "SELL",
    "value_cr": 25.9,
    "kind": "Bulk",
-   "move_since_pct": 3.28,
+   "move_since_pct": 8.36,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -612,7 +1812,7 @@
    "side": "BUY",
    "value_cr": 25.9,
    "kind": "Bulk",
-   "move_since_pct": -3.28,
+   "move_since_pct": -8.36,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -627,7 +1827,7 @@
    "side": "BUY",
    "value_cr": 24.7,
    "kind": "Bulk",
-   "move_since_pct": -2.76,
+   "move_since_pct": -5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -642,7 +1842,7 @@
    "side": "SELL",
    "value_cr": 23.7,
    "kind": "Bulk",
-   "move_since_pct": 2.76,
+   "move_since_pct": 5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -657,7 +1857,7 @@
    "side": "BUY",
    "value_cr": 23.4,
    "kind": "Bulk",
-   "move_since_pct": -2.76,
+   "move_since_pct": -5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -672,7 +1872,7 @@
    "side": "SELL",
    "value_cr": 23.2,
    "kind": "Bulk",
-   "move_since_pct": 2.76,
+   "move_since_pct": 5.07,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -687,7 +1887,7 @@
    "side": "BUY",
    "value_cr": 22.6,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -702,7 +1902,7 @@
    "side": "SELL",
    "value_cr": 20.5,
    "kind": "Bulk",
-   "move_since_pct": 1.0,
+   "move_since_pct": 2.1,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -717,7 +1917,7 @@
    "side": "BUY",
    "value_cr": 20.5,
    "kind": "Bulk",
-   "move_since_pct": -1.0,
+   "move_since_pct": -2.1,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -732,7 +1932,7 @@
    "side": "BUY",
    "value_cr": 19.9,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -747,7 +1947,7 @@
    "side": "SELL",
    "value_cr": 19.8,
    "kind": "Bulk",
-   "move_since_pct": -0.82,
+   "move_since_pct": 18.84,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -762,7 +1962,7 @@
    "side": "SELL",
    "value_cr": 19.7,
    "kind": "Bulk",
-   "move_since_pct": 4.55,
+   "move_since_pct": 6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -777,7 +1977,7 @@
    "side": "BUY",
    "value_cr": 19.7,
    "kind": "Bulk",
-   "move_since_pct": -4.55,
+   "move_since_pct": -6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -792,7 +1992,7 @@
    "side": "SELL",
    "value_cr": 18.0,
    "kind": "Bulk",
-   "move_since_pct": 4.55,
+   "move_since_pct": 6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -807,7 +2007,7 @@
    "side": "BUY",
    "value_cr": 17.9,
    "kind": "Bulk",
-   "move_since_pct": -4.55,
+   "move_since_pct": -6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -822,7 +2022,7 @@
    "side": "BUY",
    "value_cr": 16.8,
    "kind": "Bulk",
-   "move_since_pct": -4.55,
+   "move_since_pct": -6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -837,7 +2037,7 @@
    "side": "SELL",
    "value_cr": 16.7,
    "kind": "Bulk",
-   "move_since_pct": 4.55,
+   "move_since_pct": 6.14,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -852,7 +2052,7 @@
    "side": "BUY",
    "value_cr": 16.2,
    "kind": "Bulk",
-   "move_since_pct": 0.82,
+   "move_since_pct": -18.84,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -867,7 +2067,7 @@
    "side": "SELL",
    "value_cr": 15.9,
    "kind": "Bulk",
-   "move_since_pct": 0.52,
+   "move_since_pct": 2.02,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -882,7 +2082,7 @@
    "side": "BUY",
    "value_cr": 15.9,
    "kind": "Bulk",
-   "move_since_pct": -0.52,
+   "move_since_pct": -2.02,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -897,7 +2097,7 @@
    "side": "SELL",
    "value_cr": 15.5,
    "kind": "Bulk",
-   "move_since_pct": -0.11,
+   "move_since_pct": 19.91,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -912,7 +2112,7 @@
    "side": "SELL",
    "value_cr": 15.3,
    "kind": "Bulk",
-   "move_since_pct": -2.47,
+   "move_since_pct": 0.3,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -927,7 +2127,7 @@
    "side": "BUY",
    "value_cr": 15.1,
    "kind": "Bulk",
-   "move_since_pct": -3.68,
+   "move_since_pct": -5.94,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -942,7 +2142,7 @@
    "side": "SELL",
    "value_cr": 15.1,
    "kind": "Bulk",
-   "move_since_pct": 3.68,
+   "move_since_pct": 5.94,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -957,7 +2157,7 @@
    "side": "BUY",
    "value_cr": 14.9,
    "kind": "Block",
-   "move_since_pct": -1.66,
+   "move_since_pct": -1.79,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -972,7 +2172,7 @@
    "side": "BUY",
    "value_cr": 13.4,
    "kind": "Bulk",
-   "move_since_pct": 0.0,
+   "move_since_pct": -5.0,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -987,7 +2187,7 @@
    "side": "SELL",
    "value_cr": 13.2,
    "kind": "Bulk",
-   "move_since_pct": -0.82,
+   "move_since_pct": 18.84,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -1002,7 +2202,7 @@
    "side": "SELL",
    "value_cr": 12.7,
    "kind": "Bulk",
-   "move_since_pct": 1.8,
+   "move_since_pct": -0.65,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -1017,7 +2217,7 @@
    "side": "BUY",
    "value_cr": 12.7,
    "kind": "Bulk",
-   "move_since_pct": -1.8,
+   "move_since_pct": 0.65,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -1032,7 +2232,7 @@
    "side": "SELL",
    "value_cr": 12.3,
    "kind": "Bulk",
-   "move_since_pct": 5.18,
+   "move_since_pct": 14.17,
    "client_record": {
     "calls": 0,
     "win_pct": null,
@@ -1047,1207 +2247,7 @@
    "side": "BUY",
    "value_cr": 12.3,
    "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "HJS SECURITIES PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 12.0,
-   "kind": "Bulk",
-   "move_since_pct": -0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "HJS SECURITIES PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 11.6,
-   "kind": "Bulk",
-   "move_since_pct": 0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "value_cr": 11.6,
-   "kind": "Bulk",
-   "move_since_pct": -0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "value_cr": 11.6,
-   "kind": "Bulk",
-   "move_since_pct": 0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "value_cr": 11.5,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "value_cr": 11.4,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "BUY",
-   "value_cr": 11.3,
-   "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "SELL",
-   "value_cr": 10.9,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "BUY",
-   "value_cr": 10.9,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 10.7,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "HDFC LIFE INSURANCE COMPANY LIMITED",
-   "side": "SELL",
-   "value_cr": 10.5,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "BAJAJHCARE",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": 4.96,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "SELL",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": 5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": 0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": -0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": -0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SHALPAINTS",
-   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": 0.82,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "BAJAJHCARE",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "value_cr": 10.4,
-   "kind": "Bulk",
-   "move_since_pct": -4.96,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 10.3,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 10.3,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "SELL",
-   "value_cr": 9.9,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "BUY",
-   "value_cr": 9.9,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 9.8,
-   "kind": "Bulk",
-   "move_since_pct": 5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 9.8,
-   "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "BLITZQUANT RESEARCH LLP",
-   "side": "SELL",
-   "value_cr": 9.8,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "BLITZQUANT RESEARCH LLP",
-   "side": "BUY",
-   "value_cr": 9.7,
-   "kind": "Bulk",
-   "move_since_pct": -4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "SELL",
-   "value_cr": 9.7,
-   "kind": "Bulk",
-   "move_since_pct": 5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "BUY",
-   "value_cr": 9.7,
-   "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "KRSNAA",
-   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 9.6,
-   "kind": "Bulk",
-   "move_since_pct": 4.55,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "SELL",
-   "value_cr": 9.1,
-   "kind": "Bulk",
-   "move_since_pct": 5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "BUY",
-   "value_cr": 9.1,
-   "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "QUICKHEAL",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "value_cr": 9.1,
-   "kind": "Bulk",
-   "move_since_pct": 0.0,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "QUICKHEAL",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 9.0,
-   "kind": "Bulk",
-   "move_since_pct": -0.0,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "QUICKHEAL",
-   "client": "D3 STOCK VISION LLP",
-   "side": "BUY",
-   "value_cr": 8.5,
-   "kind": "Bulk",
-   "move_since_pct": 0.0,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "QUICKHEAL",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "value_cr": 8.2,
-   "kind": "Bulk",
-   "move_since_pct": -0.0,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "SELL",
-   "value_cr": 8.1,
-   "kind": "Bulk",
-   "move_since_pct": 0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "BUY",
-   "value_cr": 8.1,
-   "kind": "Bulk",
-   "move_since_pct": -0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "GUJVICTORY",
-   "client": "A AND S TRADELINK",
-   "side": "SELL",
-   "value_cr": 7.9,
-   "kind": "Bulk",
-   "move_since_pct": -0.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 7.7,
-   "kind": "Bulk",
-   "move_since_pct": 0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 7.7,
-   "kind": "Bulk",
-   "move_since_pct": -0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 7.0,
-   "kind": "Bulk",
-   "move_since_pct": 0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "SPMLINFRA",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 7.0,
-   "kind": "Bulk",
-   "move_since_pct": -0.52,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "HTEL",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "value_cr": 6.9,
-   "kind": "Bulk",
-   "move_since_pct": 1.8,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "HTEL",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "value_cr": 6.9,
-   "kind": "Bulk",
-   "move_since_pct": -1.8,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "GUJVICTORY",
-   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 6.7,
-   "kind": "Bulk",
-   "move_since_pct": 0.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "GUJVICTORY",
-   "client": "SETU SECURITIES PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 6.5,
-   "kind": "Bulk",
-   "move_since_pct": 0.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "GUJVICTORY",
-   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 6.5,
-   "kind": "Bulk",
-   "move_since_pct": -0.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "MKJEWELS",
-   "client": "SAPAN ANIL SHAH HUF",
-   "side": "BUY",
-   "value_cr": 6.2,
-   "kind": "Bulk",
-   "move_since_pct": 2.19,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "QUICKHEAL",
-   "client": "D3 STOCK VISION LLP",
-   "side": "SELL",
-   "value_cr": 5.9,
-   "kind": "Bulk",
-   "move_since_pct": -0.0,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "HTEL",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "value_cr": 5.9,
-   "kind": "Bulk",
-   "move_since_pct": 1.8,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "HTEL",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "value_cr": 5.8,
-   "kind": "Bulk",
-   "move_since_pct": -1.8,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "HTEL",
-   "client": "ARK GLOBAL EMERGING COMPANIES LP",
-   "side": "BUY",
-   "value_cr": 5.3,
-   "kind": "Bulk",
-   "move_since_pct": -1.8,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "JARO",
-   "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 5.0,
-   "kind": "Bulk",
-   "move_since_pct": -5.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "symbol": "CHAVDA",
-   "client": "APURVA JAIN",
-   "side": "SELL",
-   "value_cr": 5.0,
-   "kind": "Bulk",
-   "move_since_pct": null,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "PEAK XV PARTNERS INVESTMENTS VI",
-   "side": "SELL",
-   "value_cr": 1327.2,
-   "kind": "Bulk",
-   "move_since_pct": -0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "MOTILAL OSWAL MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 724.9,
-   "kind": "Bulk",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "SEQUOIA CAPITAL GLOBAL GROWTH FUND III-U.S./ INDIA ANNEX FUNDL.P.",
-   "side": "SELL",
-   "value_cr": 308.8,
-   "kind": "Bulk",
-   "move_since_pct": -0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "APLAPOLLO",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "BUY",
-   "value_cr": 302.1,
-   "kind": "Bulk",
-   "move_since_pct": -1.83,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "APLAPOLLO",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "SELL",
-   "value_cr": 300.7,
-   "kind": "Bulk",
-   "move_since_pct": 1.83,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "PATANJALI",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "SELL",
-   "value_cr": 265.7,
-   "kind": "Bulk",
-   "move_since_pct": 2.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "PATANJALI",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "BUY",
-   "value_cr": 262.7,
-   "kind": "Bulk",
-   "move_since_pct": -2.24,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "MIRAE ASSET MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 110.0,
-   "kind": "Bulk",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
-   "side": "BUY",
-   "value_cr": 100.0,
-   "kind": "Bulk",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "SBI MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 100.0,
-   "kind": "Bulk",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 100.0,
-   "kind": "Bulk",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "FIBE",
-   "client": "CARNELIAN ASSET MANAGEMENT & ADVISORS PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 92.5,
-   "kind": "Bulk",
-   "move_since_pct": 0.89,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HUBTOWN",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "SELL",
-   "value_cr": 85.7,
-   "kind": "Bulk",
-   "move_since_pct": -0.25,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HUBTOWN",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "BUY",
-   "value_cr": 84.6,
-   "kind": "Bulk",
-   "move_since_pct": 0.25,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "FIBE",
-   "client": "AMANSA HOLDING PRIVATE LTD.",
-   "side": "BUY",
-   "value_cr": 83.4,
-   "kind": "Bulk",
-   "move_since_pct": 0.89,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "ICICI PRUDENTIAL MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 75.0,
-   "kind": "Block",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "CROMPTON",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "SELL",
-   "value_cr": 69.3,
-   "kind": "Bulk",
-   "move_since_pct": -7.14,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "CROMPTON",
-   "client": "GRAVITON RESEARCH CAPITAL LLP",
-   "side": "BUY",
-   "value_cr": 69.1,
-   "kind": "Bulk",
-   "move_since_pct": 7.14,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "GRINFRA",
-   "client": "ICICI PRUDENTIAL MUTUAL FUND",
-   "side": "BUY",
-   "value_cr": 60.1,
-   "kind": "Bulk",
-   "move_since_pct": -3.53,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "LALBABA",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "value_cr": 52.0,
-   "kind": "Bulk",
-   "move_since_pct": 7.04,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "LALBABA",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "value_cr": 51.9,
-   "kind": "Bulk",
-   "move_since_pct": -7.04,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "HONASA",
-   "client": "ICICI LIFE INSURANCE LIMITED",
-   "side": "BUY",
-   "value_cr": 50.0,
-   "kind": "Block",
-   "move_since_pct": 0.18,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "FIBE",
-   "client": "KAMAL KUMAR KABRA",
-   "side": "BUY",
-   "value_cr": 41.5,
-   "kind": "Bulk",
-   "move_since_pct": 0.89,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "LALBABA",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "SELL",
-   "value_cr": 39.3,
-   "kind": "Bulk",
-   "move_since_pct": 7.04,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "LALBABA",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "BUY",
-   "value_cr": 36.4,
-   "kind": "Bulk",
-   "move_since_pct": -7.04,
-   "client_record": {
-    "calls": 0,
-    "win_pct": null,
-    "avg_net_pct": null,
-    "label": "THIN_DATA"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "symbol": "AGIIL",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "SELL",
-   "value_cr": 34.7,
-   "kind": "Bulk",
-   "move_since_pct": 3.7,
+   "move_since_pct": -14.17,
    "client_record": {
     "calls": 0,
     "win_pct": null,

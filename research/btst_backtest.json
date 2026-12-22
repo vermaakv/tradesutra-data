@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-21T21:49:30Z",
+ "generated_at": "2026-12-22T20:00:40Z",
  "rule": "BTST: up 1%+, close in the top 20% of the day's range, volume 1.5x the 20-day average, above the 20-day EMA; STBT mirror. Entry at the close, exit at the next open; target 1R, stop 0.75 ATR (or the day's low/high). Charges: delivery 0.34% (BTST), F&O 0.12% (STBT).",
  "note": "Daily data: full-day volume, no VWAP check (the app adds both live at 3:10 PM).",
  "data_from": "2025-01-14",
- "data_to": "2026-12-18",
+ "data_to": "2026-12-21",
  "BTST": {
   "setup": "BTST",
   "horizon": "btst",
-  "calls": 2745,
+  "calls": 2746,
   "wins": 1056,
   "win_pct": 38.5,
   "avg_net_pct": -0.25,
@@ -17,27 +17,27 @@
  "BTST_last_6m": {
   "setup": "BTST",
   "horizon": "btst",
-  "calls": 843,
-  "wins": 274,
-  "win_pct": 32.5,
-  "avg_net_pct": -0.299,
+  "calls": 837,
+  "wins": 270,
+  "win_pct": 32.3,
+  "avg_net_pct": -0.302,
   "label": "NO_EDGE"
  },
  "STBT": {
   "setup": "STBT",
   "horizon": "btst",
-  "calls": 1841,
+  "calls": 1846,
   "wins": 538,
-  "win_pct": 29.2,
-  "avg_net_pct": -0.099,
+  "win_pct": 29.1,
+  "avg_net_pct": -0.1,
   "label": "NO_EDGE"
  },
  "STBT_last_6m": {
   "setup": "STBT",
   "horizon": "btst",
-  "calls": 454,
+  "calls": 459,
   "wins": 96,
-  "win_pct": 21.1,
+  "win_pct": 20.9,
   "avg_net_pct": -0.333,
   "label": "NO_EDGE"
  }

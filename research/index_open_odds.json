@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "items": [
   {
    "index": "NIFTY",
    "condition": "all days",
-   "cases": 496,
-   "gap_up_pct": 24.6,
-   "flat_pct": 53.8,
-   "gap_down_pct": 21.6
+   "cases": 497,
+   "gap_up_pct": 24.5,
+   "flat_pct": 53.9,
+   "gap_down_pct": 21.5
   },
   {
    "index": "NIFTY",
@@ -37,10 +37,10 @@
   {
    "index": "NIFTY",
    "condition": "closed in bottom 20% of day range",
-   "cases": 116,
-   "gap_up_pct": 25.9,
-   "flat_pct": 50.0,
-   "gap_down_pct": 24.1
+   "cases": 117,
+   "gap_up_pct": 25.6,
+   "flat_pct": 50.4,
+   "gap_down_pct": 23.9
   },
   {
    "index": "NIFTY",
@@ -69,18 +69,18 @@
   {
    "index": "NIFTY",
    "condition": "PCR 0.8 or less",
-   "cases": 208,
-   "gap_up_pct": 23.6,
-   "flat_pct": 51.4,
-   "gap_down_pct": 25.0
+   "cases": 209,
+   "gap_up_pct": 23.4,
+   "flat_pct": 51.7,
+   "gap_down_pct": 24.9
   },
   {
    "index": "NIFTY",
    "condition": "ATM IV up 10% or more",
-   "cases": 128,
-   "gap_up_pct": 28.9,
-   "flat_pct": 50.0,
-   "gap_down_pct": 21.1
+   "cases": 129,
+   "gap_up_pct": 28.7,
+   "flat_pct": 50.4,
+   "gap_down_pct": 20.9
   },
   {
    "index": "NIFTY",
@@ -93,10 +93,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "all days",
-   "cases": 496,
-   "gap_up_pct": 22.8,
-   "flat_pct": 52.4,
-   "gap_down_pct": 24.8
+   "cases": 497,
+   "gap_up_pct": 22.7,
+   "flat_pct": 52.5,
+   "gap_down_pct": 24.7
   },
   {
    "index": "BANKNIFTY",
@@ -109,10 +109,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "day closed down 1% or more",
-   "cases": 54,
-   "gap_up_pct": 35.2,
-   "flat_pct": 29.6,
-   "gap_down_pct": 35.2
+   "cases": 55,
+   "gap_up_pct": 34.5,
+   "flat_pct": 30.9,
+   "gap_down_pct": 34.5
   },
   {
    "index": "BANKNIFTY",
@@ -125,10 +125,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "closed in bottom 20% of day range",
-   "cases": 108,
-   "gap_up_pct": 18.5,
-   "flat_pct": 49.1,
-   "gap_down_pct": 32.4
+   "cases": 109,
+   "gap_up_pct": 18.3,
+   "flat_pct": 49.5,
+   "gap_down_pct": 32.1
   },
   {
    "index": "BANKNIFTY",
@@ -157,10 +157,10 @@
   {
    "index": "BANKNIFTY",
    "condition": "PCR 0.8 or less",
-   "cases": 125,
-   "gap_up_pct": 25.6,
-   "flat_pct": 44.0,
-   "gap_down_pct": 30.4
+   "cases": 126,
+   "gap_up_pct": 25.4,
+   "flat_pct": 44.4,
+   "gap_down_pct": 30.2
   },
   {
    "index": "BANKNIFTY",
