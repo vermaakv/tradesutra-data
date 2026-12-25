@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T19:40:07Z",
+ "generated_at": "2026-12-25T19:26:59Z",
  "rule": "BTST: up 1%+, close in the top 20% of the day's range, volume 1.5x the 20-day average, above the 20-day EMA; STBT mirror. Entry at the close, exit at the next open; target 1R, stop 0.75 ATR (or the day's low/high). Charges: delivery 0.34% (BTST), F&O 0.12% (STBT).",
  "note": "Daily data: full-day volume, no VWAP check (the app adds both live at 3:10 PM).",
  "data_from": "2025-01-14",

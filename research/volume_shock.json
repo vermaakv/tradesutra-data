@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T19:40:07Z",
+ "generated_at": "2026-12-25T19:26:59Z",
  "date": "2026-12-24",
  "as_of": "NSE end-of-day bhavcopy",
- "days_of_history": 244,
+ "days_of_history": 304,
  "rule": "volume >= 3x previous 20-day average and traded value >= Rs 25 cr",
  "items": [
   {
