@@ -1,0 +1,621 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2027-01-02T03:42:26Z",
+ "date": "2027-01-01",
+ "lists": {
+  "selling": [
+   {
+    "symbol": "CGPOWER",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 749.9
+   },
+   {
+    "symbol": "DATAPATTNS",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 5065.0
+   },
+   {
+    "symbol": "GVT&D",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 3935.0
+   },
+   {
+    "symbol": "KARURVYSYA",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 305.4
+   },
+   {
+    "symbol": "KAYNES",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 2363.0
+   },
+   {
+    "symbol": "SBICARD",
+    "signs": [
+     "oi_sell_3",
+     "oi_sell_5"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)",
+     "Futures OI up 10%+ in 5 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 519.0
+   },
+   {
+    "symbol": "SYRMA",
+    "signs": [
+     "oi_sell_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.043,
+    "base": 0.0263,
+    "cases": 721,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 1615.2
+   },
+   {
+    "symbol": "ACUTAAS",
+    "signs": [
+     "oi_sell_5"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 5 days while the price fell (short build-up)"
+    ],
+    "status": "proven",
+    "hit": 0.0378,
+    "base": 0.0263,
+    "cases": 1032,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 4312.0
+   },
+   {
+    "symbol": "MFSL",
+    "signs": [
+     "long_unwinding_2d+deliv"
+    ],
+    "reasons": [
+     "2 days of long unwinding with heavy delivery"
+    ],
+    "status": "under_test",
+    "hit": 0.0392,
+    "base": 0.0263,
+    "cases": 102,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 1393.3
+   },
+   {
+    "symbol": "ULTRACEMCO",
+    "signs": [
+     "long_unwinding_2d+deliv"
+    ],
+    "reasons": [
+     "2 days of long unwinding with heavy delivery"
+    ],
+    "status": "under_test",
+    "hit": 0.0392,
+    "base": 0.0263,
+    "cases": 102,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 11529.0
+   }
+  ],
+  "buying": [
+   {
+    "symbol": "BANDHANBNK",
+    "signs": [
+     "oi_buy_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price rose (long build-up)"
+    ],
+    "status": "under_test",
+    "hit": 0.0305,
+    "base": 0.041,
+    "cases": 492,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 148.05
+   },
+   {
+    "symbol": "LODHA",
+    "signs": [
+     "oi_buy_3"
+    ],
+    "reasons": [
+     "Futures OI up 10%+ in 3 days while the price rose (long build-up)"
+    ],
+    "status": "under_test",
+    "hit": 0.0305,
+    "base": 0.041,
+    "cases": 492,
+    "target_text": "a 3 x ATR move on days 3-5",
+    "close": 1245.0
+   }
+  ],
+  "big_move": [
+   {
+    "symbol": "SAIL",
+    "reasons": [
+     "Put-call OI ratio 1.3 or more + Downtrend (close below falling 20-day average)"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.524,
+    "base": 0.324,
+    "cases": 92,
+    "typical_move_pct": 2.91,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "JINDALSTEL",
+    "reasons": [
+     "Put-call OI ratio 1.3 or more + Downtrend (close below falling 20-day average)"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.524,
+    "base": 0.324,
+    "cases": 92,
+    "typical_move_pct": 2.91,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "DELHIVERY",
+    "reasons": [
+     "Volume dry-up, then 2x spike + ATM IV up 15% or more in a day"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.459,
+    "base": 0.324,
+    "cases": 460,
+    "typical_move_pct": 2.82,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "LICHSGFIN",
+    "reasons": [
+     "Close in bottom 10% of range on 1.5x volume + Downtrend (close below falling 20-day average)"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.444,
+    "base": 0.324,
+    "cases": 569,
+    "typical_move_pct": 2.93,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "HYUNDAI",
+    "reasons": [
+     "Close in bottom 10% of range on 1.5x volume + Downtrend (close below falling 20-day average)"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.444,
+    "base": 0.324,
+    "cases": 569,
+    "typical_move_pct": 2.93,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "DMART",
+    "reasons": [
+     "Close in bottom 10% of range on 1.5x volume + Downtrend (close below falling 20-day average)"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.444,
+    "base": 0.324,
+    "cases": 569,
+    "typical_move_pct": 2.93,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "GROWW",
+    "reasons": [
+     "Futures long build-up + Futures OI up 10% or more in a day"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.409,
+    "base": 0.324,
+    "cases": 1827,
+    "typical_move_pct": 2.65,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "CUPID",
+    "reasons": [
+     "Futures long build-up + Futures OI up 10% or more in a day"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.409,
+    "base": 0.324,
+    "cases": 1827,
+    "typical_move_pct": 2.65,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "TDPOWERSYS",
+    "reasons": [
+     "Futures long build-up + Futures OI up 10% or more in a day"
+    ],
+    "rule": "Tradable Move",
+    "direction_hint": "up",
+    "hit": 0.409,
+    "base": 0.324,
+    "cases": 1827,
+    "typical_move_pct": 2.65,
+    "typical_days": 3,
+    "status": "proven"
+   },
+   {
+    "symbol": "BANDHANBNK",
+    "reasons": [
+     "ATM IV up 15% or more in a day + Close below 50-day average"
+    ],
+    "rule": "Multi-Day Run",
+    "direction_hint": "up",
+    "hit": 0.096,
+    "base": 0.048,
+    "cases": 2443,
+    "typical_move_pct": 8.83,
+    "typical_days": 4,
+    "status": "proven"
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "reasons": [
+     "ATM IV up 15% or more in a day"
+    ],
+    "rule": "Multi-Day Run",
+    "direction_hint": "up",
+    "hit": 0.082,
+    "base": 0.048,
+    "cases": 7355,
+    "typical_move_pct": 9.95,
+    "typical_days": 4,
+    "status": "proven"
+   },
+   {
+    "symbol": "LLOYDSME",
+    "reasons": [
+     "ATM IV up 15% or more in a day"
+    ],
+    "rule": "Multi-Day Run",
+    "direction_hint": "up",
+    "hit": 0.082,
+    "base": 0.048,
+    "cases": 7355,
+    "typical_move_pct": 9.95,
+    "typical_days": 4,
+    "status": "proven"
+   },
+   {
+    "symbol": "EICHERMOT",
+    "reasons": [
+     "Volume 3x normal + Close above 20-day high"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "up",
+    "hit": 0.062,
+    "base": 0.009,
+    "cases": 737,
+    "typical_move_pct": 6.87,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "SHREECEM",
+    "reasons": [
+     "Delivery % 1.5x its 20-day average + Futures short build-up"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "up",
+    "hit": 0.044,
+    "base": 0.009,
+    "cases": 408,
+    "typical_move_pct": 5.66,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "LODHA",
+    "reasons": [
+     "Futures long build-up + Day closed down 1% or more"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "up",
+    "hit": 0.034,
+    "base": 0.009,
+    "cases": 105,
+    "typical_move_pct": 7.66,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "HBLENGINE",
+    "reasons": [
+     "Futures OI up 10% or more in a day"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "down",
+    "hit": 0.026,
+    "base": 0.006,
+    "cases": 4479,
+    "typical_move_pct": 6.6,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "WOCKPHARMA",
+    "reasons": [
+     "Futures OI up 10% or more in a day"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "down",
+    "hit": 0.026,
+    "base": 0.006,
+    "cases": 4479,
+    "typical_move_pct": 6.6,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "PATANJALI",
+    "reasons": [
+     "Volume dry-up, then 2x spike + Futures short covering"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "up",
+    "hit": 0.023,
+    "base": 0.009,
+    "cases": 846,
+    "typical_move_pct": 6.43,
+    "typical_days": 1,
+    "status": "proven"
+   },
+   {
+    "symbol": "ASTRAL",
+    "reasons": [
+     "Distribution: 3 down days, high delivery, OI rising"
+    ],
+    "rule": "One-Day Burst",
+    "direction_hint": "down",
+    "hit": 0.011,
+    "base": 0.006,
+    "cases": 1004,
+    "typical_move_pct": 6.48,
+    "typical_days": 1,
+    "status": "proven"
+   }
+  ]
+ },
+ "signs": [
+  {
+   "id": "oi_sell_3",
+   "name": "Futures OI up 10%+ in 3 days while the price fell (short build-up)",
+   "list": "selling",
+   "direction": "dn",
+   "target": "run",
+   "target_text": "a 3 x ATR move on days 3-5",
+   "status": "proven",
+   "cases_needed": 115,
+   "train_cases": 993,
+   "train_hit": 0.0675,
+   "train_base": 0.037,
+   "lift_train": 1.8237,
+   "test_cases": 721,
+   "test_hit": 0.043,
+   "test_base": 0.0263,
+   "test_opposite": 0.0291,
+   "lift_test": 1.634
+  },
+  {
+   "id": "oi_sell_5",
+   "name": "Futures OI up 10%+ in 5 days while the price fell (short build-up)",
+   "list": "selling",
+   "direction": "dn",
+   "target": "run",
+   "target_text": "a 3 x ATR move on days 3-5",
+   "status": "proven",
+   "cases_needed": 115,
+   "train_cases": 1450,
+   "train_hit": 0.0552,
+   "train_base": 0.037,
+   "lift_train": 1.4912,
+   "test_cases": 1032,
+   "test_hit": 0.0378,
+   "test_base": 0.0263,
+   "test_opposite": 0.0271,
+   "lift_test": 1.4362
+  },
+  {
+   "id": "long_unwinding_2d+deliv",
+   "name": "2 days of long unwinding with heavy delivery",
+   "list": "selling",
+   "direction": "dn",
+   "target": "run",
+   "target_text": "a 3 x ATR move on days 3-5",
+   "status": "under_test",
+   "cases_needed": 115,
+   "train_cases": 115,
+   "train_hit": 0.0522,
+   "train_base": 0.037,
+   "lift_train": 1.4102,
+   "test_cases": 102,
+   "test_hit": 0.0392,
+   "test_base": 0.0263,
+   "test_opposite": 0.0392,
+   "lift_test": 1.4904
+  },
+  {
+   "id": "discount_deep",
+   "name": "Futures far below their usual premium (deep discount)",
+   "list": "selling",
+   "direction": "dn",
+   "target": "trade",
+   "target_text": "1 x ATR in that direction before 1 x ATR against, within 3 days",
+   "status": "watch",
+   "cases_needed": 30,
+   "train_cases": 1864,
+   "train_hit": 0.368,
+   "train_base": 0.3324,
+   "lift_train": 1.1073,
+   "test_cases": 1838,
+   "test_hit": 0.4516,
+   "test_base": 0.3462,
+   "test_opposite": 0.2225,
+   "lift_test": 1.3045
+  },
+  {
+   "id": "oi_buy_3",
+   "name": "Futures OI up 10%+ in 3 days while the price rose (long build-up)",
+   "list": "buying",
+   "direction": "up",
+   "target": "run",
+   "target_text": "a 3 x ATR move on days 3-5",
+   "status": "under_test",
+   "cases_needed": 100,
+   "train_cases": 756,
+   "train_hit": 0.0423,
+   "train_base": 0.0403,
+   "lift_train": 1.0514,
+   "test_cases": 492,
+   "test_hit": 0.0305,
+   "test_base": 0.041,
+   "test_opposite": 0.0386,
+   "lift_test": 0.7432
+  },
+  {
+   "id": "long_buildup_3d+deliv",
+   "name": "3 days of long build-up with heavy delivery",
+   "list": "buying",
+   "direction": "up",
+   "target": "run",
+   "target_text": "a 3 x ATR move on days 3-5",
+   "status": "under_test",
+   "cases_needed": 100,
+   "train_cases": 156,
+   "train_hit": 0.0321,
+   "train_base": 0.0403,
+   "lift_train": 0.7961,
+   "test_cases": 89,
+   "test_hit": 0.0225,
+   "test_base": 0.041,
+   "test_opposite": 0.0112,
+   "lift_test": 0.5478
+  },
+  {
+   "id": "deliv+clv_buy_3",
+   "name": "Heavy delivery and closes near the day's high for 3 days",
+   "list": "buying",
+   "direction": "up",
+   "target": "run10",
+   "target_text": "a 3 x ATR move within 10 days",
+   "status": "watch",
+   "cases_needed": 100,
+   "train_cases": 48,
+   "train_hit": 0.1667,
+   "train_base": 0.1224,
+   "lift_train": 1.3612,
+   "test_cases": 42,
+   "test_hit": 0.1429,
+   "test_base": 0.1213,
+   "test_opposite": 0.0238,
+   "lift_test": 1.1779
+  },
+  {
+   "id": "premium_high",
+   "name": "Futures far above their usual premium",
+   "list": "buying",
+   "direction": "up",
+   "target": "trade",
+   "target_text": "1 x ATR in that direction before 1 x ATR against, within 3 days",
+   "status": "under_test",
+   "cases_needed": 100,
+   "train_cases": 1398,
+   "train_hit": 0.3126,
+   "train_base": 0.347,
+   "lift_train": 0.9008,
+   "test_cases": 1331,
+   "test_hit": 0.3749,
+   "test_base": 0.3327,
+   "test_opposite": 0.2697,
+   "lift_test": 1.1267
+  }
+ ],
+ "rules": {
+  "proven": "30+ cases (more for rare moves, 100+ for buying signs) in both the older and the newer (unseen) part, at least 1.2x the normal rate in both, and better than the opposite move",
+  "watch": "30+ unseen cases and at least 1.2x on the unseen part only",
+  "under_test": "no edge proven yet; shown for information, never used for picks"
+ },
+ "note": "Watch list, not a buy or sell signal. Signs are tested again every night on new data."
+}
